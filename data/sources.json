@@ -1,0 +1,2095 @@
+[
+ {
+  "id": "872b908a",
+  "company": "Allegro",
+  "url": "https://allegro.tech/2018/08/postmortem-why-allegro-went-down.html",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 1
+ },
+ {
+  "id": "9ca1ccb1",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/74876-2/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 824,
+  "url_year": null
+ },
+ {
+  "id": "2ab7ea5d",
+  "company": "CircleCI",
+  "url": "https://discuss.circleci.com/t/incident-report-november-8-2021-jobs-stuck-in-a-not-running-state/41890",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 757,
+  "url_year": "2021"
+ },
+ {
+  "id": "a54f58e0",
+  "company": "CircleCI",
+  "url": "https://discuss.circleci.com/t/post-incident-report-april-4-2025-circleci-ui-loading-build-triggering-issues/53208",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 962,
+  "url_year": "2025"
+ },
+ {
+  "id": "a9be7ff6",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20211006135542/https://blog.cloudflare.com/todays-outage-post-mortem-82515/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1400,
+  "url_year": null
+ },
+ {
+  "id": "8716eb88",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20211016040522/https://blog.cloudflare.com/cloudflare-outage-on-july-17-2020/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1258,
+  "url_year": "2020"
+ },
+ {
+  "id": "0d011b9d",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20220621124002/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1858,
+  "url_year": "2022"
+ },
+ {
+  "id": "683959c3",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20221112015610/https://blog.cloudflare.com/partial-cloudflare-outage-on-october-25-2022/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1625,
+  "url_year": "2022"
+ },
+ {
+  "id": "f47ce59f",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-january-24th-2023/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2654,
+  "url_year": "2023"
+ },
+ {
+  "id": "9251eb58",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/1-1-1-1-lookup-failures-on-october-4th-2023/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2139,
+  "url_year": "2023"
+ },
+ {
+  "id": "6365402c",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 3045,
+  "url_year": "2025"
+ },
+ {
+  "id": "d9d30283",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/5-december-2025-outage/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1529,
+  "url_year": "2025"
+ },
+ {
+  "id": "ddc53062",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2896,
+  "url_year": "2026"
+ },
+ {
+  "id": "2a54fbdf",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-february-6-2025/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2368,
+  "url_year": "2025"
+ },
+ {
+  "id": "44ef835a",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2202,
+  "url_year": "2025"
+ },
+ {
+  "id": "e740c521",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-june-20-2024/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2944,
+  "url_year": "2024"
+ },
+ {
+  "id": "cfb0cfbf",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-october-30-2023/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1810,
+  "url_year": "2023"
+ },
+ {
+  "id": "8c6d57ba",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1233,
+  "url_year": null
+ },
+ {
+  "id": "fb17410f",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/route-leak-incident-january-22-2026/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1743,
+  "url_year": "2026"
+ },
+ {
+  "id": "421de40e",
+  "company": "Datadog",
+  "url": "https://www.datadoghq.com/blog/2020-09-25-infrastructure-connectivity-issue/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2577,
+  "url_year": "2020"
+ },
+ {
+  "id": "fa502f8a",
+  "company": "Enom",
+  "url": "https://enomstatus.com/incidents/03q064h6rb7x",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 0
+ },
+ {
+  "id": "f3c05d91",
+  "company": "Etsy",
+  "url": "https://web.archive.org/web/20211201033341/https://codeascraft.com/2012/01/23/solr-bittorrent-index-replication/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 4022,
+  "url_year": "2012"
+ },
+ {
+  "id": "c2bf0b6e",
+  "company": "Facebook",
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1389,
+  "url_year": "2021"
+ },
+ {
+  "id": "284859fc",
+  "company": "Facebook",
+  "url": "https://blog.thousandeyes.com/facebook-outage-deep-dive/",
+  "list_section": "Config Errors",
+  "status": "error:403"
+ },
+ {
+  "id": "7e708ded",
+  "company": "Firefox",
+  "url": "https://web.archive.org/web/20250314111052/https://hacks.mozilla.org/2022/02/retrospective-and-technical-details-on-the-recent-firefox-outage/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1623,
+  "url_year": "2022"
+ },
+ {
+  "id": "f780e1d1",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/the-library/dns-outage-post-mortem/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1500,
+  "url_year": null
+ },
+ {
+  "id": "d5a17a97",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-august-2024/",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 359
+ },
+ {
+  "id": "e9c68344",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-february-2026/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1168,
+  "url_year": "2026"
+ },
+ {
+  "id": "6f429c2a",
+  "company": "GoCardless",
+  "url": "https://gocardless.com/blog/incident-review-api-and-dashboard-outage-on-10th-october/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 3682,
+  "url_year": null
+ },
+ {
+  "id": "df9c6463",
+  "company": "Google",
+  "url": "https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 918,
+  "url_year": null
+ },
+ {
+  "id": "9f35d7ce",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incident/compute/16007",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 3595,
+  "url_year": null
+ },
+ {
+  "id": "f75555e5",
+  "company": "Google",
+  "url": "https://googleblog.blogspot.com/2014/01/todays-outage-for-several-google.html",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 501,
+  "url_year": "2014"
+ },
+ {
+  "id": "cec4150b",
+  "company": "Google",
+  "url": "https://web.archive.org/web/20151008061104/http://code.google.com/p/chromium/issues/detail?id=165171",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1716,
+  "url_year": null
+ },
+ {
+  "id": "c55e6edc",
+  "company": "Google",
+  "url": "https://googleblog.blogspot.com/2009/01/this-site-may-harm-your-computer-on.html",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 409,
+  "url_year": "2009"
+ },
+ {
+  "id": "cc37f1e3",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incident/compute/17007#5659118702428160",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1292,
+  "url_year": null
+ },
+ {
+  "id": "6038315e",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incident/storage/19002",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1778,
+  "url_year": null
+ },
+ {
+  "id": "129304a5",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incident/cloud-networking/19009",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 6398,
+  "url_year": null
+ },
+ {
+  "id": "9162f112",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/1xkAB1KmLrh5g3v9ZEZ7",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1295,
+  "url_year": null
+ },
+ {
+  "id": "4a85c6b9",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/6PM5mNd43NbMqjCZ5REh",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1796,
+  "url_year": null
+ },
+ {
+  "id": "e2a84f72",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/vLsxuKoRvykNHW3nnhsJ",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1367,
+  "url_year": null
+ },
+ {
+  "id": "137dffad",
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/1091",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 2
+ },
+ {
+  "id": "bc89fe04",
+  "company": "Heroku",
+  "url": "https://blog.heroku.com/how-i-broke-git-push-heroku-main",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1150,
+  "url_year": null
+ },
+ {
+  "id": "08d1a980",
+  "company": "Keepthescore",
+  "url": "https://web.archive.org/web/20201101133510/https://keepthescore.co/blog/posts/deleting_the_production_database/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 595,
+  "url_year": null
+ },
+ {
+  "id": "863324b3",
+  "company": "Microsoft",
+  "url": "https://azure.microsoft.com/en-us/blog/update-on-azure-storage-service-interruption/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1862,
+  "url_year": null
+ },
+ {
+  "id": "b1120bdb",
+  "company": "NPM",
+  "url": "https://blog.npmjs.org/post/74949623024/2014-01-28-outage-postmortem.html",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 236
+ },
+ {
+  "id": "74db67b3",
+  "company": "OWASA",
+  "url": "https://web.archive.org/web/20210226170650/https://indyweek.com/news/archives/human-error-caused-owasa-fluoride-overdose-owasa-sorry/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 748,
+  "url_year": null
+ },
+ {
+  "id": "0795c455",
+  "company": "PagerDuty",
+  "url": "https://status.pagerduty.com/incidents/vbp7ht2647l8",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 3
+ },
+ {
+  "id": "bcdcd28d",
+  "company": "Razorpay",
+  "url": "https://web.archive.org/web/20250207075402/https://razorpay.com/blog/day-of-rds-multi-az-failover/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1781,
+  "url_year": null
+ },
+ {
+  "id": "35f8c6cb",
+  "company": "rust-lang",
+  "url": "https://blog.rust-lang.org/inside-rust/2023/02/08/dns-outage-portmortem.html",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 6
+ },
+ {
+  "id": "0b1d8e4f",
+  "company": "rust-lang",
+  "url": "https://blog.rust-lang.org/inside-rust/2023/07/21/crates-io-postmortem.html",
+  "list_section": "Config Errors",
+  "status": "too_short",
+  "words": 6
+ },
+ {
+  "id": "ff5ccc2a",
+  "company": "Stack Overflow",
+  "url": "https://web.archive.org/web/20201020103424/https://stackstatus.net/post/96025967369/outage-post-mortem-august-25th-2014",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 494,
+  "url_year": "2014"
+ },
+ {
+  "id": "b1f5ff90",
+  "company": "Sentry",
+  "url": "https://blog.sentry.io/2016/06/14/security-incident-june-12-2016",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1136,
+  "url_year": "2016"
+ },
+ {
+  "id": "88cce619",
+  "company": "TravisCI",
+  "url": "https://www.traviscistatus.com/incidents/khzk8bg4p9sy",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 2545,
+  "url_year": null
+ },
+ {
+  "id": "a7589d7e",
+  "company": "TravisCI",
+  "url": "https://web.archive.org/web/20221220114914/https://blog.travis-ci.com/2016-09-30-the-day-we-deleted-our-vm-images/",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1153,
+  "url_year": "2016"
+ },
+ {
+  "id": "b856ff23",
+  "company": "TravisCI",
+  "url": "https://www.traviscistatus.com/incidents/sxrh0l46czqn",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1385,
+  "url_year": null
+ },
+ {
+  "id": "3b8ed949",
+  "company": "TravisCI",
+  "url": "https://www.traviscistatus.com/incidents/z2b3lz2kwcfp",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 1596,
+  "url_year": null
+ },
+ {
+  "id": "65278d48",
+  "company": "TUI",
+  "url": "https://assets.publishing.service.gov.uk/media/604f423be90e077fdf88493f/Boeing_737-8K5_G-TAWG_04-21.pdf",
+  "list_section": "Config Errors",
+  "status": "skipped_format"
+ },
+ {
+  "id": "015b678d",
+  "company": "Turso",
+  "url": "https://blog.turso.tech/incident-2023-12-04-data-leak-and-loss-in-some-free-tier-databases-7cba5bc7",
+  "list_section": "Config Errors",
+  "status": "ok",
+  "words": 789,
+  "url_year": "2023"
+ },
+ {
+  "id": "5540f313",
+  "company": "Valve",
+  "url": "https://blog.thousandeyes.com/steam-outage-monitor-data-center-connectivity/",
+  "list_section": "Config Errors",
+  "status": "error:403"
+ },
+ {
+  "id": "094e9c7a",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/2329B7/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 8140,
+  "url_year": null
+ },
+ {
+  "id": "07e14468",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/67457/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 2780,
+  "url_year": null
+ },
+ {
+  "id": "f143d133",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/4372T8/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 2378,
+  "url_year": null
+ },
+ {
+  "id": "3c4d8790",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/656481/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 1071,
+  "url_year": null
+ },
+ {
+  "id": "52f98a47",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/56489/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 4617,
+  "url_year": null
+ },
+ {
+  "id": "564002ea",
+  "company": "ARPANET",
+  "url": "https://datatracker.ietf.org/doc/html/rfc789.html",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 3966,
+  "url_year": null
+ },
+ {
+  "id": "21554700",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20211015231917/https://blog.cloudflare.com/a-byzantine-failure-in-the-real-world/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 2276,
+  "url_year": null
+ },
+ {
+  "id": "87ae18b0",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/post-mortem-on-cloudflare-control-plane-and-analytics-outage/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 3384,
+  "url_year": null
+ },
+ {
+  "id": "54a220a4",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/major-data-center-power-failure-again-cloudflare-code-orange-tested/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 2386,
+  "url_year": null
+ },
+ {
+  "id": "d897cf92",
+  "company": "FirstEnergy / General Electric",
+  "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 12665,
+  "url_year": null
+ },
+ {
+  "id": "3c018450",
+  "company": "GitHub",
+  "url": "https://github.com/blog/2106-january-28th-incident-report",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 1451,
+  "url_year": null
+ },
+ {
+  "id": "4508142c",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incident/compute/15056#5719570367119360",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 2870,
+  "url_year": null
+ },
+ {
+  "id": "b16d8472",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/fmEL9i2fArADKawkZAa2",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 39041,
+  "url_year": null
+ },
+ {
+  "id": "0867b10e",
+  "company": "PythonAnywhere",
+  "url": "https://blog.pythonanywhere.com/189/",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 3203,
+  "url_year": null
+ },
+ {
+  "id": "198b0269",
+  "company": "Sun",
+  "url": "https://www.forbes.com/forbes/2000/1113/6613068a.html#6d1bdc036162",
+  "list_section": "Hardware/Power Failures",
+  "status": "ok",
+  "words": 1239,
+  "url_year": "2000"
+ },
+ {
+  "id": "6d963166",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/101925/",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 3778,
+  "url_year": null
+ },
+ {
+  "id": "caddc66d",
+  "company": "CCP Games",
+  "url": "https://community.eveonline.com/news/dev-blogs/about-the-boot.ini-issue/",
+  "list_section": "Conflicts",
+  "status": "error:URLError"
+ },
+ {
+  "id": "d159aad4",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/the-library/downtime-last-saturday/",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 1874,
+  "url_year": null
+ },
+ {
+  "id": "a25aa4cf",
+  "company": "GitHub",
+  "url": "https://blog.github.com/2018-10-30-oct21-post-incident-analysis/",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 2893,
+  "url_year": "2018"
+ },
+ {
+  "id": "f3e560b5",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2020/",
+  "list_section": "Conflicts",
+  "status": "too_short",
+  "words": 389
+ },
+ {
+  "id": "69dcd3cb",
+  "company": "GoCardless",
+  "url": "https://gocardless.com/blog/zero-downtime-postgres-migrations-the-hard-parts/",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 1354,
+  "url_year": null
+ },
+ {
+  "id": "073f4d9c",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incident/compute/17003#5660850647990272",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 1516,
+  "url_year": null
+ },
+ {
+  "id": "18f11a27",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/eo76pxZiDgWVz4z3kmUv",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 1181,
+  "url_year": null
+ },
+ {
+  "id": "91002963",
+  "company": "incident.io",
+  "url": "https://incident.io/blog/one-two-skip-a-few",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 1805,
+  "url_year": null
+ },
+ {
+  "id": "43611f4a",
+  "company": "Knight Capital",
+  "url": "https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 7935,
+  "url_year": "2014"
+ },
+ {
+  "id": "50371ba6",
+  "company": "WebKit code repository",
+  "url": "https://web.archive.org/web/20210306015541/https://digital.ai/catalyst-blog/subversion-sha1-collision-problem-statement-prevention-and-remediation-options",
+  "list_section": "Conflicts",
+  "status": "ok",
+  "words": 2405,
+  "url_year": null
+ },
+ {
+  "id": "903eeb59",
+  "company": "Azure",
+  "url": "https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/",
+  "list_section": "Time",
+  "status": "ok",
+  "words": 3725,
+  "url_year": "2012"
+ },
+ {
+  "id": "391474c5",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20211104160742/https://blog.cloudflare.com/how-and-why-the-leap-second-affected-cloudflare-dns/",
+  "list_section": "Time",
+  "status": "ok",
+  "words": 1349,
+  "url_year": null
+ },
+ {
+  "id": "ff0d2c49",
+  "company": "Linux",
+  "url": "https://web.archive.org/web/20220427012208/https://lkml.org/lkml/2009/1/2/373",
+  "list_section": "Time",
+  "status": "ok",
+  "words": 648,
+  "url_year": "2009"
+ },
+ {
+  "id": "5005f393",
+  "company": "Linux",
+  "url": "https://web.archive.org/web/20220320100036/https://lkml.org/lkml/2012/7/1/203",
+  "list_section": "Time",
+  "status": "ok",
+  "words": 763,
+  "url_year": "2012"
+ },
+ {
+  "id": "d0699f4f",
+  "company": "Mozilla",
+  "url": "https://web.archive.org/web/20250303152906/https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/",
+  "list_section": "Time",
+  "status": "ok",
+  "words": 847,
+  "url_year": "2019"
+ },
+ {
+  "id": "c3cc1d3d",
+  "company": "CircleCI",
+  "url": "https://status.circleci.com/incidents/8rklh3qqckp1",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 2262,
+  "url_year": null
+ },
+ {
+  "id": "7496575c",
+  "company": "CircleCI",
+  "url": "https://discuss.circleci.com/t/post-incident-report-april-4-2025-delays-in-starting-workflows/53113",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 644,
+  "url_year": "2025"
+ },
+ {
+  "id": "08a52878",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/the-library/github-availability-this-week/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 1607,
+  "url_year": null
+ },
+ {
+  "id": "b1e6f2e4",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/february-service-disruptions-post-incident-analysis/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 1437,
+  "url_year": null
+ },
+ {
+  "id": "f49abf74",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-may-2021/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 602,
+  "url_year": "2021"
+ },
+ {
+  "id": "8f99df46",
+  "company": "GitHub",
+  "url": "https://github.blog/2022-03-23-an-update-on-recent-service-disruptions/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 889,
+  "url_year": "2022"
+ },
+ {
+  "id": "12a533df",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/addressing-githubs-recent-availability-issues/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 1349,
+  "url_year": null
+ },
+ {
+  "id": "4c0eceb1",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/addressing-githubs-recent-availability-issues-2/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 1474,
+  "url_year": null
+ },
+ {
+  "id": "b1d07b87",
+  "company": "GitHub",
+  "url": "https://github.blog/2021-12-01-github-availability-report-november-2021/",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 587,
+  "url_year": "2021"
+ },
+ {
+  "id": "7f35630e",
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/2558",
+  "list_section": "Database",
+  "status": "too_short",
+  "words": 2
+ },
+ {
+  "id": "1eb8c18a",
+  "company": "incident.io",
+  "url": "https://incident.io/blog/database-performance",
+  "list_section": "Database",
+  "status": "ok",
+  "words": 2186,
+  "url_year": null
+ },
+ {
+  "id": "c6106401",
+  "company": "incident.io",
+  "url": "https://status.incident.io/incidents/01JRDFKAGE07YYDY0KZR137BX3/write-up",
+  "list_section": "Database",
+  "status": "too_short",
+  "words": 389
+ },
+ {
+  "id": "07be97dc",
+  "company": "Allegro",
+  "url": "https://allegro.tech/2015/01/allegro-cast-post-mortem.html",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 1
+ },
+ {
+  "id": "30f41b3f",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/41926/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 933,
+  "url_year": null
+ },
+ {
+  "id": "add3c5ef",
+  "company": "Amazon",
+  "url": "https://web.archive.org/web/20220403060108/https://status.aws.amazon.com/s3-20080720.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 847,
+  "url_year": null
+ },
+ {
+  "id": "d4066868",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/65648/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 5722,
+  "url_year": null
+ },
+ {
+  "id": "8ce68b2c",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/680342/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3327,
+  "url_year": null
+ },
+ {
+  "id": "06a929ff",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/680587/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1197,
+  "url_year": null
+ },
+ {
+  "id": "4372c3e9",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/5467D2/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 4364,
+  "url_year": null
+ },
+ {
+  "id": "11948c4e",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/11201/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2201,
+  "url_year": null
+ },
+ {
+  "id": "a5487057",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/12721/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3876,
+  "url_year": null
+ },
+ {
+  "id": "2f800774",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/65649/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 642,
+  "url_year": null
+ },
+ {
+  "id": "b796c429",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/17908/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2405,
+  "url_year": null
+ },
+ {
+  "id": "490f0293",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/061323/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2024,
+  "url_year": null
+ },
+ {
+  "id": "ffaab405",
+  "company": "Amazon",
+  "url": "https://aws.amazon.com/message/073024/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2031,
+  "url_year": null
+ },
+ {
+  "id": "9555def9",
+  "company": "AppNexus",
+  "url": "https://web.archive.org/web/20250505112812/https://medium.com/xandr-tech/2013-09-17-outage-postmortem-586b19ae4307",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1650,
+  "url_year": "2013"
+ },
+ {
+  "id": "b89e82b3",
+  "company": "AT&T",
+  "url": "https://users.csc.calpoly.edu/~jdalbey/SWE/Papers/att_collapse.html",
+  "list_section": "Uncategorized",
+  "status": "error:URLError"
+ },
+ {
+  "id": "43866100",
+  "company": "Atlassian",
+  "url": "https://www.atlassian.com/engineering/post-incident-review-april-2022-outage",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 7856,
+  "url_year": "2022"
+ },
+ {
+  "id": "7ee5f7df",
+  "company": "Basecamp",
+  "url": "https://signalvnoise.com/posts/3729-basecamp-network-attack-postmortem",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1086,
+  "url_year": null
+ },
+ {
+  "id": "d239d99e",
+  "company": "Basecamp",
+  "url": "https://web.archive.org/web/20220529044310/https://m.signalvnoise.com/postmortem-on-the-read-only-outage-of-basecamp-on-november-9th-2018/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 781,
+  "url_year": "2018"
+ },
+ {
+  "id": "f85f00ba",
+  "company": "BBC Online",
+  "url": "https://www.bbc.co.uk/blogs/internet/entries/a37b0470-47d4-3991-82bb-a7d5b8803771",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 876,
+  "url_year": null
+ },
+ {
+  "id": "3df7fa04",
+  "company": "Bintray",
+  "url": "https://web.archive.org/web/20210421222929/https://status.bintray.com/incidents/w4dfr0rpznkt",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 580,
+  "url_year": null
+ },
+ {
+  "id": "08b9077d",
+  "company": "Bitly",
+  "url": "https://blog.bitly.com/post/85260908544/more-detail",
+  "list_section": "Uncategorized",
+  "status": "error:404"
+ },
+ {
+  "id": "671717c2",
+  "company": "BrowserStack",
+  "url": "https://www.browserstack.com/attack-and-downtime-on-9-November",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 8
+ },
+ {
+  "id": "6281089d",
+  "company": "Buildkite",
+  "url": "https://building.buildkite.com/outage-post-mortem-for-august-23rd-82b619a3679b",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2488,
+  "url_year": null
+ },
+ {
+  "id": "880ab9ae",
+  "company": "Bungie",
+  "url": "https://web.archive.org/web/20230504222953/https://www.bungie.net/en/News/Article/48723",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1747,
+  "url_year": null
+ },
+ {
+  "id": "3ac9bb55",
+  "company": "CCP Games",
+  "url": "https://community.eveonline.com/news/dev-blogs/behind-the-scenes-of-a-long-eve-online-downtime/",
+  "list_section": "Uncategorized",
+  "status": "error:URLError"
+ },
+ {
+  "id": "b8e875fe",
+  "company": "CCP Games",
+  "url": "https://community.eveonline.com/news/dev-blogs/sleeping-beauty/",
+  "list_section": "Uncategorized",
+  "status": "error:URLError"
+ },
+ {
+  "id": "e5734c70",
+  "company": "Chef.io",
+  "url": "https://www.chef.io/blog/2014/07/10/supermarket-intermittent-unresponsiveness-postmortem/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 946,
+  "url_year": "2014"
+ },
+ {
+  "id": "9711760b",
+  "company": "CircleCI",
+  "url": "https://circleci.statuspage.io/incidents/hr0mm9xmm3x6",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2108,
+  "url_year": null
+ },
+ {
+  "id": "626889e7",
+  "company": "CircleCI",
+  "url": "https://circleci.com/blog/jan-4-2023-incident-report/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2547,
+  "url_year": "2023"
+ },
+ {
+  "id": "dc5c560a",
+  "company": "CircleCI",
+  "url": "https://web.archive.org/web/20180121023549/http://circleci.com/blog/mongohq-security-incident-response/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1048,
+  "url_year": null
+ },
+ {
+  "id": "27332e26",
+  "company": "CircleCI",
+  "url": "https://discuss.circleci.com/t/postmortem-march-26-april-10-workflow-delay-incidents/30060",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2046,
+  "url_year": null
+ },
+ {
+  "id": "9d684692",
+  "company": "CircleCI",
+  "url": "https://discuss.circleci.com/t/postmortem-may-21-2021-delay-in-starting-docker-jobs-machine-remote-docker-environments-blocked/40274",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1990,
+  "url_year": "2021"
+ },
+ {
+  "id": "ffbb379c",
+  "company": "CircleCI",
+  "url": "https://status.circleci.com/incidents/dcqb3fykhgvg",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1924,
+  "url_year": null
+ },
+ {
+  "id": "d4bad48c",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20211029020126/https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3569,
+  "url_year": null
+ },
+ {
+  "id": "708423dd",
+  "company": "Cloudflare",
+  "url": "https://web.archive.org/web/20211006055154/https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 4959,
+  "url_year": "2019"
+ },
+ {
+  "id": "d7283f9f",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1468,
+  "url_year": "2025"
+ },
+ {
+  "id": "be08b65d",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2725,
+  "url_year": "2025"
+ },
+ {
+  "id": "84eea228",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/how-cloudflare-mitigated-yet-another-okta-compromise/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 882,
+  "url_year": null
+ },
+ {
+  "id": "8657f597",
+  "company": "Cloudflare",
+  "url": "https://blog.cloudflare.com/response-to-salesloft-drift-incident/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3517,
+  "url_year": null
+ },
+ {
+  "id": "471326a7",
+  "company": "CrowdStrike",
+  "url": "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 5723,
+  "url_year": null
+ },
+ {
+  "id": "6d207f53",
+  "company": "Datadog",
+  "url": "https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2414,
+  "url_year": "2023"
+ },
+ {
+  "id": "2c6afa7e",
+  "company": "Discord",
+  "url": "https://status.discordapp.com/incidents/dj3l6lw926kl",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1642,
+  "url_year": null
+ },
+ {
+  "id": "2b730d15",
+  "company": "Discord",
+  "url": "https://status.discordapp.com/incidents/qk9cdgnqnhcn",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1338,
+  "url_year": null
+ },
+ {
+  "id": "3050fce1",
+  "company": "Dropbox",
+  "url": "https://blogs.dropbox.com/tech/2014/01/outage-post-mortem/",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "76a547a4",
+  "company": "Duo",
+  "url": "https://status.duo.com/incidents/4w07bmvnt359",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1059,
+  "url_year": null
+ },
+ {
+  "id": "8628022d",
+  "company": "Epic Games",
+  "url": "https://web.archive.org/web/20220430011642/https://www.epicgames.com/fortnite/en-US/news/postmortem-of-service-outage-at-3-4m-ccu",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2795,
+  "url_year": null
+ },
+ {
+  "id": "83160920",
+  "company": "European Space Agency",
+  "url": "https://en.wikipedia.org/wiki/Cluster_%28spacecraft%29?oldid=217305667",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1278,
+  "url_year": null
+ },
+ {
+  "id": "e5a3f682",
+  "company": "Elastic",
+  "url": "https://www.elastic.co/blog/elastic-cloud-january-18-2019-incident-report",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1079,
+  "url_year": "2019"
+ },
+ {
+  "id": "56023152",
+  "company": "Elastic",
+  "url": "https://www.elastic.co/blog/elastic-cloud-incident-report-feburary-4-2019",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2098,
+  "url_year": "2019"
+ },
+ {
+  "id": "b282680d",
+  "company": "ESLint",
+  "url": "https://eslint.org/blog/2018/07/postmortem-for-malicious-package-publishes",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 751,
+  "url_year": "2018"
+ },
+ {
+  "id": "acc2d82b",
+  "company": "Etsy",
+  "url": "https://blog.etsy.com/news/2012/demystifying-site-outages/",
+  "list_section": "Uncategorized",
+  "status": "error:403"
+ },
+ {
+  "id": "a23420b1",
+  "company": "Fastly",
+  "url": "https://www.fastly.com/blog/summary-of-june-8-outage",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 736,
+  "url_year": null
+ },
+ {
+  "id": "6c97e1fe",
+  "company": "Flowdock",
+  "url": "https://web.archive.org/web/20220704223244/https://flowdock-resources.s3.amazonaws.com/legal/Flowdock-RCA-For-Incident-On-2020-04-21.pdf",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "14dd26f2",
+  "company": "Foursquare",
+  "url": "https://web.archive.org/web/20230602082218/https://news.ycombinator.com/item?id=1769761",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 13283,
+  "url_year": null
+ },
+ {
+  "id": "00282305",
+  "company": "Gentoo",
+  "url": "https://wiki.gentoo.org/wiki/Github/2018-06-28",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1867,
+  "url_year": "2018"
+ },
+ {
+  "id": "359784b1",
+  "company": "GitHub",
+  "url": "https://githubengineering.com/ddos-incident-report/",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 9
+ },
+ {
+  "id": "2051f9de",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/the-library/network-problems-last-friday/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1882,
+  "url_year": null
+ },
+ {
+  "id": "c535fd83",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/the-library/denial-of-service-attacks/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1456,
+  "url_year": null
+ },
+ {
+  "id": "7a531b47",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-july-2024/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 859,
+  "url_year": "2024"
+ },
+ {
+  "id": "b207a812",
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2024/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 419,
+  "url_year": "2024"
+ },
+ {
+  "id": "efd95315",
+  "company": "Gitlab",
+  "url": "https://docs.google.com/document/d/1ScqXAdb6BjhsDzCo3qdPYbt1uULzgZqPO8zHeHHarS0/preview?sle=true&hl=en&forcehl=1#heading=h.dfbilqgnc5sf",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 22
+ },
+ {
+  "id": "cb229706",
+  "company": "Gitlab",
+  "url": "https://about.gitlab.com/2017/02/10/postmortem-of-database-outage-of-january-31/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 4296,
+  "url_year": "2017"
+ },
+ {
+  "id": "a9f4194e",
+  "company": "Google",
+  "url": "https://gist.github.com/jomo/2bae3821acb433d0446d",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 667,
+  "url_year": null
+ },
+ {
+  "id": "227540d9",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/X8SNkK2BPyCrc1sveeiu",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 978,
+  "url_year": null
+ },
+ {
+  "id": "666bd4d8",
+  "company": "Google",
+  "url": "https://www.google.com/appsstatus/dashboard/incidents/k71P8nHp32hgcMSsC3mR",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 990,
+  "url_year": null
+ },
+ {
+  "id": "97c67a0f",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/mREMLwZFe3FuLLn3zfTw",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1012,
+  "url_year": null
+ },
+ {
+  "id": "87fc2272",
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2981,
+  "url_year": null
+ },
+ {
+  "id": "ad94d952",
+  "company": "GPS/GLONASS",
+  "url": "https://web.archive.org/web/20250903124227/https://www.gps.gov/governance/advisory/meetings/2014-06/beutler1.pdf",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "12333e14",
+  "company": "Healthcare.gov",
+  "url": "https://web.archive.org/web/20201108122248/https://www.bloomberg.com/opinion/articles/2015-09-16/how-healthcare-gov-went-so-so-wrong",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1342,
+  "url_year": "2015"
+ },
+ {
+  "id": "993e9830",
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/642?postmortem",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 2
+ },
+ {
+  "id": "bbd1b8a9",
+  "company": "Heroku",
+  "url": "https://engineering.heroku.com/blogs/2017-02-15-filesystem-corruption-on-heroku-dynos/",
+  "list_section": "Uncategorized",
+  "status": "error:URLError"
+ },
+ {
+  "id": "57a8dd29",
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/1042",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 2
+ },
+ {
+  "id": "3ec01a50",
+  "company": "Heroku",
+  "url": "https://blog.heroku.com/april-2022-incident-review",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1391,
+  "url_year": "2022"
+ },
+ {
+  "id": "051f07d6",
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/2451",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 2
+ },
+ {
+  "id": "fd1e7a9e",
+  "company": "Homebrew",
+  "url": "https://web.archive.org/web/20210813020247/https://brew.sh/2018/08/05/security-incident-disclosure/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 424,
+  "url_year": "2018"
+ },
+ {
+  "id": "98a347cd",
+  "company": "Honeycomb",
+  "url": "https://www.honeycomb.io/blog/incident-resolution-september-retrospective/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1629,
+  "url_year": null
+ },
+ {
+  "id": "f09dc0d0",
+  "company": "Honeycomb",
+  "url": "https://www.honeycomb.io/blog/incident-review-designed-failing/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1340,
+  "url_year": null
+ },
+ {
+  "id": "6c0fce5d",
+  "company": "Honeycomb",
+  "url": "https://www.honeycomb.io/blog/incident-review-shepherd-cache-delays/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1526,
+  "url_year": null
+ },
+ {
+  "id": "cc924570",
+  "company": "Honeycomb",
+  "url": "https://www.honeycomb.io/blog/incident-review-what-comes-up-must-first-go-down/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1594,
+  "url_year": null
+ },
+ {
+  "id": "f8672f16",
+  "company": "incident.io",
+  "url": "https://incident.io/blog/intermittent-downtime",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2433,
+  "url_year": null
+ },
+ {
+  "id": "fff96a4c",
+  "company": "incident.io",
+  "url": "https://incident.io/blog/clouds-caches-and-connection-conundrums",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2363,
+  "url_year": null
+ },
+ {
+  "id": "d8472ca9",
+  "company": "incident.io",
+  "url": "https://incident.io/blog/service-disruption-october-20th-2025",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2601,
+  "url_year": "2025"
+ },
+ {
+  "id": "1b8a826f",
+  "company": "Indian Electricity Grid",
+  "url": "https://web.archive.org/web/20220124104632/https://cercind.gov.in/2012/orders/Final_Report_Grid_Disturbance.pdf",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "9d57edd2",
+  "company": "Instapaper",
+  "url": "https://web.archive.org/web/20211124170124/https://medium.com/making-instapaper/instapaper-outage-cause-recovery-3c32a7e9cc5f",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1954,
+  "url_year": null
+ },
+ {
+  "id": "521c91d2",
+  "company": "Intel",
+  "url": "https://web.archive.org/web/20241105190743/http://42gems.com/blog/?p=735",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2903,
+  "url_year": null
+ },
+ {
+  "id": "605c15d7",
+  "company": "Joyent",
+  "url": "https://web.archive.org/web/20220528044329/https://www.joyent.com/blog/manta-postmortem-7-27-2015",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3108,
+  "url_year": "2015"
+ },
+ {
+  "id": "79cdc705",
+  "company": "Joyent",
+  "url": "https://web.archive.org/web/20220406095752/https://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1245,
+  "url_year": "2014"
+ },
+ {
+  "id": "362e50ef",
+  "company": "Kickstarter",
+  "url": "https://web.archive.org/web/20170728131458/https://kickstarter.engineering/the-day-the-replication-died-e543ba45f262",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 986,
+  "url_year": null
+ },
+ {
+  "id": "6b942e15",
+  "company": "Kings College London",
+  "url": "https://regmedia.co.uk/2017/02/23/kcl_external_review.pdf",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "a973a674",
+  "company": "Launchdarkly",
+  "url": "https://status.launchdarkly.com/incidents/yltrp45vtxm2",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 249
+ },
+ {
+  "id": "ab8836c5",
+  "company": "Launchdarkly",
+  "url": "https://launchdarkly.com/blog/what-happened-what-we-learned-and-how-were-improving/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1158,
+  "url_year": null
+ },
+ {
+  "id": "40a1dccf",
+  "company": "Mailgun",
+  "url": "https://status.mailgun.com/incidents/p9nxxql8g9rh",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 736,
+  "url_year": null
+ },
+ {
+  "id": "18b7f9a9",
+  "company": "Mandrill",
+  "url": "https://mailchimp.com/what-we-learned-from-the-recent-mandrill-outage/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2079,
+  "url_year": null
+ },
+ {
+  "id": "71da945d",
+  "company": "Medium",
+  "url": "https://web.archive.org/web/20160426163728/https://medium.com/medium-eng/the-curious-case-of-disappearing-polish-s-fa398313d4df",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2050,
+  "url_year": null
+ },
+ {
+  "id": "ae0ebd1a",
+  "company": "Metrist",
+  "url": "https://web.archive.org/web/20230927050430/https://metrist.io/blog/how-we-found-azures-unannounced-breaking-change/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1365,
+  "url_year": null
+ },
+ {
+  "id": "6abeacc4",
+  "company": "NASA",
+  "url": "https://www.doneyles.com/LM/Tales.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 9829,
+  "url_year": null
+ },
+ {
+  "id": "b6eba61c",
+  "company": "NASA",
+  "url": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3811,
+  "url_year": null
+ },
+ {
+  "id": "9515354d",
+  "company": "NASA",
+  "url": "https://web.archive.org/web/20161230103247/https://research.microsoft.com/en-us/um/people/mbj/Mars_Pathfinder/Authoritative_Account.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2824,
+  "url_year": null
+ },
+ {
+  "id": "ef60cb3e",
+  "company": "Netflix",
+  "url": "https://netflixtechblog.com/post-mortem-of-october-22-2012-aws-degradation-efcee3ab40d5",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1239,
+  "url_year": "2012"
+ },
+ {
+  "id": "26e6aed5",
+  "company": "North American Electric Power System",
+  "url": "https://www3.epa.gov/region1/npdes/merrimackstation/pdfs/ar/AR-1165.pdf",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "c1a736c0",
+  "company": "Okta",
+  "url": "https://www.okta.com/blog/2022/03/oktas-investigation-of-the-january-2022-compromise/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1215,
+  "url_year": "2022"
+ },
+ {
+  "id": "389b2ea8",
+  "company": "OpenAI",
+  "url": "https://web.archive.org/web/20240426015133/https://openai.com/blog/march-20-chatgpt-outage",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1025,
+  "url_year": null
+ },
+ {
+  "id": "c18aa35f",
+  "company": "PagerDuty",
+  "url": "https://web.archive.org/web/20211019062735/https://www.pagerduty.com/blog/outage-post-mortem-april-13-2013/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 751,
+  "url_year": "2013"
+ },
+ {
+  "id": "6eae5110",
+  "company": "PagerDuty",
+  "url": "https://status.pagerduty.com/incidents/70m30bh7qfmx",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 3
+ },
+ {
+  "id": "edd1f24a",
+  "company": "Parity",
+  "url": "https://web.archive.org/web/20180830181639/https://paritytech.io/the-multi-sig-hack-a-postmortem/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1348,
+  "url_year": null
+ },
+ {
+  "id": "64021422",
+  "company": "Platform.sh",
+  "url": "https://web.archive.org/web/20201202234639/https://medium.com/@florian_7764/technical-post-mortem-of-the-august-incident-82ab4c3d6547",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1269,
+  "url_year": null
+ },
+ {
+  "id": "98961f5c",
+  "company": "Reddit",
+  "url": "https://web.archive.org/web/20221029203405/https://www.reddit.com/r/announcements/comments/4y0m56/why_reddit_was_down_on_aug_11/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 4116,
+  "url_year": null
+ },
+ {
+  "id": "feb5b44a",
+  "company": "Reddit",
+  "url": "https://web.archive.org/web/20230727225235/https://www.reddit.com/r/RedditEng/comments/11xx5o0/you_broke_reddit_the_piday_outage/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3176,
+  "url_year": null
+ },
+ {
+  "id": "873d4e30",
+  "company": "Roblox",
+  "url": "https://blog.roblox.com/2022/01/roblox-return-to-service-10-28-10-31-2021/",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "1cd2a613",
+  "company": "Salesforce",
+  "url": "https://help.salesforce.com/apex/HTViewSolution?urlname=Root-Cause-Message-for-Disruption-of-Service-on-NA14-May-2016&language=en_US",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 9
+ },
+ {
+  "id": "5050ab1c",
+  "company": "Salesforce",
+  "url": "https://help.salesforce.com/s/articleView?id=000396429&type=1",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 9
+ },
+ {
+  "id": "5461b705",
+  "company": "Sentry",
+  "url": "https://blog.sentry.io/2015/07/23/transaction-id-wraparound-in-postgres",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1904,
+  "url_year": "2015"
+ },
+ {
+  "id": "eaf7c17e",
+  "company": "Shapeshift",
+  "url": "http://web.archive.org/web/20160610080136/https://www.scribd.com/doc/309574927/ShapeShift-Post-Mortem-Public",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 3528,
+  "url_year": null
+ },
+ {
+  "id": "0d44f5fc",
+  "company": "Skyliner",
+  "url": "https://web.archive.org/web/20251230063242/https://blog.skyliner.io/post-mortem-outages-on-1-19-17-and-1-23-17-3f65cc6f693e",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 45
+ },
+ {
+  "id": "3dc1aad0",
+  "company": "Slack",
+  "url": "https://web.archive.org/web/20181208123409/https://slackhq.com/this-was-not-normal-really",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1056,
+  "url_year": null
+ },
+ {
+  "id": "1ab67bb4",
+  "company": "Slack",
+  "url": "https://slack.engineering/slacks-outage-on-january-4th-2021/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1862,
+  "url_year": "2021"
+ },
+ {
+  "id": "040fc6fe",
+  "company": "Slack",
+  "url": "https://slack.engineering/slacks-incident-on-2-22-22/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2811,
+  "url_year": null
+ },
+ {
+  "id": "780ec5d9",
+  "company": "Spotify",
+  "url": "https://labs.spotify.com/2013/06/04/incident-management-at-spotify/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1416,
+  "url_year": "2013"
+ },
+ {
+  "id": "1f86b341",
+  "company": "Square",
+  "url": "https://web.archive.org/web/20210818034431/https://medium.com/square-corner-blog/incident-summary-2017-03-16-2f65be39297",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1558,
+  "url_year": "2017"
+ },
+ {
+  "id": "f3a8715a",
+  "company": "Stackdriver",
+  "url": "https://www.stackdriver.com/post-mortem-october-23-stackdriver-outage/",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 2207,
+  "url_year": null
+ },
+ {
+  "id": "7cc89cda",
+  "company": "Stack Exchange",
+  "url": "http://web.archive.org/web/20150404235419/https://stackstatus.net/post/115305251014/outage-postmortem-march-31-2015",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 841,
+  "url_year": "2015"
+ },
+ {
+  "id": "4c29293c",
+  "company": "Stack Exchange",
+  "url": "http://web.archive.org/web/20160720200842/https://stackstatus.net/post/147710624694/outage-postmortem-july-20-2016",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 519,
+  "url_year": "2016"
+ },
+ {
+  "id": "7d83f809",
+  "company": "Stack Exchange",
+  "url": "https://meta.stackoverflow.com/q/340960/2422776",
+  "list_section": "Uncategorized",
+  "status": "error:403"
+ },
+ {
+  "id": "74b28e8a",
+  "company": "Stack Exchange",
+  "url": "http://web.archive.org/web/20170130231315/https://stackstatus.net/post/156407746074/outage-postmortem-january-24-2017",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 329
+ },
+ {
+  "id": "5b931175",
+  "company": "Strava",
+  "url": "https://engineering.strava.com/the-upload-outage-of-july-29-2014/",
+  "list_section": "Uncategorized",
+  "status": "error:404"
+ },
+ {
+  "id": "92882031",
+  "company": "Stripe",
+  "url": "https://support.stripe.com/questions/outage-postmortem-2015-10-08-utc",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 4
+ },
+ {
+  "id": "1e3c56df",
+  "company": "Sweden",
+  "url": "https://www.pri.org/stories/2012-02-23/new-clues-emerge-centuries-old-swedish-shipwreck",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 881,
+  "url_year": "2012"
+ },
+ {
+  "id": "16c03d4b",
+  "company": "Tarsnap",
+  "url": "https://mail.tarsnap.com/tarsnap-announce/msg00035.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1308,
+  "url_year": null
+ },
+ {
+  "id": "eb432b22",
+  "company": "Telstra",
+  "url": "https://web.archive.org/web/20170202055452/https://www.businessinsider.com.au/a-fire-in-a-telstra-exchange-is-causing-flight-delays-and-network-outages-2017-2",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 492,
+  "url_year": "2017"
+ },
+ {
+  "id": "d4e99a88",
+  "company": "Therac-25",
+  "url": "http://sunnyday.mit.edu/papers/therac.pdf",
+  "list_section": "Uncategorized",
+  "status": "skipped_format"
+ },
+ {
+  "id": "36645f5a",
+  "company": "trivago",
+  "url": "https://tech.trivago.com/2021/10/05/postmortem-removing-all-users-from-github.com/trivago/",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 0
+ },
+ {
+  "id": "ad5f41e2",
+  "company": "Twilio",
+  "url": "https://www.twilio.com/blog/2013/07/billing-incident-post-mortem-breakdown-analysis-and-root-cause.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1281,
+  "url_year": "2013"
+ },
+ {
+  "id": "e6538697",
+  "company": "Twilio",
+  "url": "https://status.twilio.com/incidents/wdrlk4qps0z1",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 545,
+  "url_year": null
+ },
+ {
+  "id": "02694651",
+  "company": "Valve",
+  "url": "https://github.com/valvesoftware/steam-for-linux/issues/3671",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1929,
+  "url_year": null
+ },
+ {
+  "id": "1ed57793",
+  "company": "Xubuntu",
+  "url": "https://lists.ubuntu.com/archives/xubuntu-users/2025-November/012210.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 762,
+  "url_year": "2025"
+ },
+ {
+  "id": "54a078e0",
+  "company": "Yeller",
+  "url": "https://web.archive.org/web/20201018145502/http://yellerapp.com/posts/2014-08-04-postmortem1.html",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 1101,
+  "url_year": "2014"
+ },
+ {
+  "id": "e3413e93",
+  "company": "Zerodha",
+  "url": "https://zerodha.com/marketintel/bulletin/229363/post-mortem-of-technical-issue-august-29-2019",
+  "list_section": "Uncategorized",
+  "status": "too_short",
+  "words": 387
+ },
+ {
+  "id": "93152e98",
+  "company": "Zerodha",
+  "url": "https://zerodha.com/marketintel/bulletin/105569/postmortem-trading-and-hanging-orders-on-12th-april-2018",
+  "list_section": "Uncategorized",
+  "status": "ok",
+  "words": 528,
+  "url_year": "2018"
+ }
+]

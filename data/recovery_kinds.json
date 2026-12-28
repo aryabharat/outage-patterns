@@ -1,0 +1,5 @@
+{
+ "_about": "Hand-sorted by reading each quote. action = a step taken during the response made it worse. surge = returning traffic, retries, backlog or mass restarts did.",
+ "action": ["015b678d","040fc6fe","0867b10e","08a52878","0d011b9d","2051f9de","21554700","2ab7ea5d","2c6afa7e","3c4d8790","40a1dccf","43611f4a","6c0fce5d","7cc89cda","880ab9ae","8c6d57ba","903eeb59","9555def9","a7589d7e","ab8836c5","ad5f41e2","b207a812","cfb0cfbf","d7283f9f","d8472ca9","e740c521","f780e1d1","ffbb379c"],
+ "surge": ["07e14468","1ab67bb4","1f86b341","2a54fbdf","3dc1aad0","56023152","6281089d","6365402c","6d963166","79cdc705","87ae18b0","87fc2272","88cce619","8ce68b2c","9711760b","a25aa4cf","a5487057","a9be7ff6","b1d07b87","be08b65d","c3cc1d3d","d4066868","f143d133"]
+}

@@ -1,0 +1,342 @@
+[
+ {
+  "company": "Valve",
+  "url": "https://github.com/valvesoftware/steam-for-linux/issues/3671",
+  "reason": "Issue comment thread about a client script bug that deleted users' files; no service incident, and the cause is only guessed at by commenters."
+ },
+ {
+  "company": "Healthcare.gov",
+  "url": "https://web.archive.org/web/20201108122248/https://www.bloomberg.com/opinion/articles/2015-09-16/how-healthcare-gov-went-so-so-wrong",
+  "reason": "Opinion column about contracting and management of HealthCare.gov; no specific service incident or technical cause is explained."
+ },
+ {
+  "company": "Sun",
+  "url": "https://www.forbes.com/forbes/2000/1113/6613068a.html#6d1bdc036162",
+  "reason": "Press article about a hardware memory flaw crashing Sun servers at many customers; no specific software or internet service incident is analysed."
+ },
+ {
+  "company": "Sweden",
+  "url": "https://www.pri.org/stories/2012-02-23/new-clues-emerge-centuries-old-swedish-shipwreck",
+  "reason": "Maritime history article about why the warship Vasa sank; no software or internet service."
+ },
+ {
+  "company": "Linux",
+  "url": "https://web.archive.org/web/20220320100036/https://lkml.org/lkml/2012/7/1/203",
+  "reason": "Kernel mailing list message diagnosing a leap second timer bug; no specific service incident is described."
+ },
+ {
+  "company": "Intel",
+  "url": "https://web.archive.org/web/20241105190743/http://42gems.com/blog/?p=735",
+  "reason": "hardware history, not a service incident"
+ },
+ {
+  "company": "NASA",
+  "url": "https://www.doneyles.com/LM/Tales.html",
+  "reason": "Spacecraft history: a retrospective on Apollo lunar module flight computer problems, not a software or internet service incident."
+ },
+ {
+  "company": "Medium",
+  "url": "https://web.archive.org/web/20160426163728/https://medium.com/medium-eng/the-curious-case-of-disappearing-polish-s-fa398313d4df",
+  "reason": "Product bug with no service incident."
+ },
+ {
+  "company": "OWASA",
+  "url": "https://web.archive.org/web/20210226170650/https://indyweek.com/news/archives/human-error-caused-owasa-fluoride-overdose-owasa-sorry/",
+  "reason": "Water utility fluoride overfeed and main break; no software or internet service."
+ },
+ {
+  "company": "European Space Agency",
+  "url": "https://en.wikipedia.org/wiki/Cluster_%28spacecraft%29?oldid=217305667",
+  "reason": "Encyclopedia history of a spacecraft launch failure, not an incident in a running software or internet service."
+ },
+ {
+  "company": "NASA",
+  "url": "https://web.archive.org/web/20161230103247/https://research.microsoft.com/en-us/um/people/mbj/Mars_Pathfinder/Authoritative_Account.html",
+  "reason": "Spacecraft history, not a software or internet service incident."
+ },
+ {
+  "company": "Reddit",
+  "url": "https://web.archive.org/web/20221029203405/https://www.reddit.com/r/announcements/comments/4y0m56/why_reddit_was_down_on_aug_11/",
+  "reason": "comment thread with no account of the cause"
+ },
+ {
+  "company": "NASA",
+  "url": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+  "reason": "Spacecraft history, not a software or internet service incident."
+ },
+ {
+  "company": "Google",
+  "url": "https://googleblog.blogspot.com/2009/01/this-site-may-harm-your-computer-on.html",
+  "reason": "Text has no account of the incident or its cause, only title and site navigation."
+ },
+ {
+  "company": "Elastic",
+  "url": "https://www.elastic.co/blog/elastic-cloud-january-18-2019-incident-report",
+  "reason": "index page; no incident described"
+ },
+ {
+  "company": "Twilio",
+  "url": "https://status.twilio.com/incidents/wdrlk4qps0z1",
+  "reason": "Status updates only; no account of the cause."
+ },
+ {
+  "company": "Stackdriver",
+  "url": "https://www.stackdriver.com/post-mortem-october-23-stackdriver-outage/",
+  "reason": "product page; no incident described"
+ },
+ {
+  "company": "Reddit",
+  "url": "https://web.archive.org/web/20230727225235/https://www.reddit.com/r/RedditEng/comments/11xx5o0/you_broke_reddit_the_piday_outage/",
+  "reason": "Archived page shows only comment-thread scaffolding with no post body or account of the cause."
+ },
+ {
+  "company": "Allegro",
+  "url": "https://allegro.tech/2018/08/postmortem-why-allegro-went-down.html",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Enom",
+  "url": "https://enomstatus.com/incidents/03q064h6rb7x",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Facebook",
+  "url": "https://blog.thousandeyes.com/facebook-outage-deep-dive/",
+  "reason": "not readable: error:403"
+ },
+ {
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-august-2024/",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/1091",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "NPM",
+  "url": "https://blog.npmjs.org/post/74949623024/2014-01-28-outage-postmortem.html",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "PagerDuty",
+  "url": "https://status.pagerduty.com/incidents/vbp7ht2647l8",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "rust-lang",
+  "url": "https://blog.rust-lang.org/inside-rust/2023/02/08/dns-outage-portmortem.html",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "rust-lang",
+  "url": "https://blog.rust-lang.org/inside-rust/2023/07/21/crates-io-postmortem.html",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "TUI",
+  "url": "https://assets.publishing.service.gov.uk/media/604f423be90e077fdf88493f/Boeing_737-8K5_G-TAWG_04-21.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Valve",
+  "url": "https://blog.thousandeyes.com/steam-outage-monitor-data-center-connectivity/",
+  "reason": "not readable: error:403"
+ },
+ {
+  "company": "FirstEnergy / General Electric",
+  "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003",
+  "reason": "over 12,000 words"
+ },
+ {
+  "company": "Google",
+  "url": "https://status.cloud.google.com/incidents/fmEL9i2fArADKawkZAa2",
+  "reason": "over 12,000 words"
+ },
+ {
+  "company": "CCP Games",
+  "url": "https://community.eveonline.com/news/dev-blogs/about-the-boot.ini-issue/",
+  "reason": "not readable: error:URLError"
+ },
+ {
+  "company": "GitHub",
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2020/",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/2558",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "incident.io",
+  "url": "https://status.incident.io/incidents/01JRDFKAGE07YYDY0KZR137BX3/write-up",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Allegro",
+  "url": "https://allegro.tech/2015/01/allegro-cast-post-mortem.html",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "AT&T",
+  "url": "https://users.csc.calpoly.edu/~jdalbey/SWE/Papers/att_collapse.html",
+  "reason": "not readable: error:URLError"
+ },
+ {
+  "company": "Bitly",
+  "url": "https://blog.bitly.com/post/85260908544/more-detail",
+  "reason": "not readable: error:404"
+ },
+ {
+  "company": "BrowserStack",
+  "url": "https://www.browserstack.com/attack-and-downtime-on-9-November",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "CCP Games",
+  "url": "https://community.eveonline.com/news/dev-blogs/behind-the-scenes-of-a-long-eve-online-downtime/",
+  "reason": "not readable: error:URLError"
+ },
+ {
+  "company": "CCP Games",
+  "url": "https://community.eveonline.com/news/dev-blogs/sleeping-beauty/",
+  "reason": "not readable: error:URLError"
+ },
+ {
+  "company": "Dropbox",
+  "url": "https://blogs.dropbox.com/tech/2014/01/outage-post-mortem/",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Etsy",
+  "url": "https://blog.etsy.com/news/2012/demystifying-site-outages/",
+  "reason": "not readable: error:403"
+ },
+ {
+  "company": "Flowdock",
+  "url": "https://web.archive.org/web/20220704223244/https://flowdock-resources.s3.amazonaws.com/legal/Flowdock-RCA-For-Incident-On-2020-04-21.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Foursquare",
+  "url": "https://web.archive.org/web/20230602082218/https://news.ycombinator.com/item?id=1769761",
+  "reason": "over 12,000 words"
+ },
+ {
+  "company": "GitHub",
+  "url": "https://githubengineering.com/ddos-incident-report/",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Gitlab",
+  "url": "https://docs.google.com/document/d/1ScqXAdb6BjhsDzCo3qdPYbt1uULzgZqPO8zHeHHarS0/preview?sle=true&hl=en&forcehl=1#heading=h.dfbilqgnc5sf",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "GPS/GLONASS",
+  "url": "https://web.archive.org/web/20250903124227/https://www.gps.gov/governance/advisory/meetings/2014-06/beutler1.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/642?postmortem",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Heroku",
+  "url": "https://engineering.heroku.com/blogs/2017-02-15-filesystem-corruption-on-heroku-dynos/",
+  "reason": "not readable: error:URLError"
+ },
+ {
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/1042",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Heroku",
+  "url": "https://status.heroku.com/incidents/2451",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Indian Electricity Grid",
+  "url": "https://web.archive.org/web/20220124104632/https://cercind.gov.in/2012/orders/Final_Report_Grid_Disturbance.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Kings College London",
+  "url": "https://regmedia.co.uk/2017/02/23/kcl_external_review.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Launchdarkly",
+  "url": "https://status.launchdarkly.com/incidents/yltrp45vtxm2",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "North American Electric Power System",
+  "url": "https://www3.epa.gov/region1/npdes/merrimackstation/pdfs/ar/AR-1165.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "PagerDuty",
+  "url": "https://status.pagerduty.com/incidents/70m30bh7qfmx",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Roblox",
+  "url": "https://blog.roblox.com/2022/01/roblox-return-to-service-10-28-10-31-2021/",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "Salesforce",
+  "url": "https://help.salesforce.com/apex/HTViewSolution?urlname=Root-Cause-Message-for-Disruption-of-Service-on-NA14-May-2016&language=en_US",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Salesforce",
+  "url": "https://help.salesforce.com/s/articleView?id=000396429&type=1",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Skyliner",
+  "url": "https://web.archive.org/web/20251230063242/https://blog.skyliner.io/post-mortem-outages-on-1-19-17-and-1-23-17-3f65cc6f693e",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Stack Exchange",
+  "url": "https://meta.stackoverflow.com/q/340960/2422776",
+  "reason": "not readable: error:403"
+ },
+ {
+  "company": "Stack Exchange",
+  "url": "http://web.archive.org/web/20170130231315/https://stackstatus.net/post/156407746074/outage-postmortem-january-24-2017",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Strava",
+  "url": "https://engineering.strava.com/the-upload-outage-of-july-29-2014/",
+  "reason": "not readable: error:404"
+ },
+ {
+  "company": "Stripe",
+  "url": "https://support.stripe.com/questions/outage-postmortem-2015-10-08-utc",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Therac-25",
+  "url": "http://sunnyday.mit.edu/papers/therac.pdf",
+  "reason": "not readable: skipped_format"
+ },
+ {
+  "company": "trivago",
+  "url": "https://tech.trivago.com/2021/10/05/postmortem-removing-all-users-from-github.com/trivago/",
+  "reason": "not readable: too_short"
+ },
+ {
+  "company": "Zerodha",
+  "url": "https://zerodha.com/marketintel/bulletin/229363/post-mortem-of-technical-issue-august-29-2019",
+  "reason": "not readable: too_short"
+ }
+]

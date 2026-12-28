@@ -1,0 +1,4 @@
+# Report text belongs to its publishers. Only links and our own analysis are committed.
+corpus/
+__pycache__/
+.DS_Store

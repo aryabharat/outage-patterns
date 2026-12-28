@@ -1,0 +1,2580 @@
+[
+ {
+  "id": "00282305",
+  "company": "Gentoo",
+  "year": 2018,
+  "url": "https://wiki.gentoo.org/wiki/Github/2018-06-28",
+  "summary": "An attacker guessed an administrator's password, took over the Gentoo GitHub organization, removed developers and pushed destructive commits.",
+  "trigger": "attack",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "015b678d",
+  "company": "Turso",
+  "year": 2023,
+  "url": "https://blog.turso.tech/incident-2023-12-04-data-leak-and-loss-in-some-free-tier-databases-7cba5bc7",
+  "summary": "A bug in a migration process gave some free-tier databases an empty backup identifier, so they shared backup storage; recreating them leaked data between users, and the fix discarded recent writes.",
+  "trigger": "code_deploy",
+  "detected_by": "customers",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "isolation",
+   "validation"
+  ]
+ },
+ {
+  "id": "040fc6fe",
+  "company": "Slack",
+  "year": 2022,
+  "url": "https://slack.engineering/slacks-incident-on-2-22-22/",
+  "summary": "A rolling Consul agent upgrade churned memcached nodes, emptying caches at peak traffic; an inefficient scatter query then overwhelmed the Vitess database in a cascading failure that blocked users from booting clients.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "overload_control"
+  ]
+ },
+ {
+  "id": "06a929ff",
+  "company": "Amazon",
+  "year": 2012,
+  "url": "https://aws.amazon.com/message/680587/",
+  "summary": "A developer's maintenance process run against production deleted ELB state data, causing API errors and degrading load balancers that the control plane then misconfigured.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "073f4d9c",
+  "company": "Google",
+  "year": 2017,
+  "url": "https://status.cloud.google.com/incident/compute/17003#5660850647990272",
+  "summary": "A large set of load balancer configuration updates hit an inefficient code path that timed out the canary, blocking all later public address changes so new or migrated VMs, VPNs and load balancers were unreachable.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "isolation",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "07e14468",
+  "company": "Amazon",
+  "year": 2012,
+  "url": "https://aws.amazon.com/message/67457/",
+  "summary": "A storm cut utility power and generators in one US East datacenter failed to take the load, taking down instances there; control plane failover and ELB backlog bugs spread impact across the region.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "failover_tested",
+   "isolation",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "0867b10e",
+  "company": "PythonAnywhere",
+  "year": 2020,
+  "url": "https://blog.pythonanywhere.com/189/",
+  "summary": "An EBS volume failure on one file server took down sites on it and, through blocked worker processes, affected others; recovery from backup volumes was slow and required a rolling reboot and volume warm-up.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "failover_tested",
+   "isolation"
+  ]
+ },
+ {
+  "id": "08a52878",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/news-insights/the-library/github-availability-this-week/",
+  "summary": "A schema migration overloaded the MySQL master and triggered unwanted automated failovers; disabling maintenance mode the next day segfaulted Pacemaker, partitioned the cluster and elected a stale node, causing downtime and data drift.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "08d1a980",
+  "company": "Keepthescore",
+  "year": 2020,
+  "url": "https://web.archive.org/web/20201101133510/https://keepthescore.co/blog/posts/deleting_the_production_database/",
+  "summary": "A function meant to reset the local database ran against production and wiped it; restoring a daily backup lost about seven hours of data.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard"
+  ]
+ },
+ {
+  "id": "094e9c7a",
+  "company": "Amazon",
+  "year": null,
+  "url": "https://aws.amazon.com/message/2329B7/",
+  "summary": "A utility transformer failure plus a generator PLC that did not connect backup power took down much of an EU West Availability Zone, overloading EC2 APIs and leaving EBS and RDS slow to recover. Separately, a snapshot cleanup bug deleted blocks still in use.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "0d011b9d",
+  "company": "Cloudflare",
+  "year": 2022,
+  "url": "https://web.archive.org/web/20220621124002/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
+  "summary": "A BGP policy change reordered terms and withdrew critical prefixes, taking 19 busy data centers offline.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "recovery_dependency",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "11948c4e",
+  "company": "Amazon",
+  "year": 2020,
+  "url": "https://aws.amazon.com/message/11201/",
+  "summary": "Adding capacity to the Kinesis front-end fleet pushed every server past an OS thread limit, breaking shard-map construction and affecting many dependent AWS services.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert",
+   "isolation",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "129304a5",
+  "company": "Google",
+  "year": 2019,
+  "url": "https://status.cloud.google.com/incident/cloud-networking/19009",
+  "summary": "A datacenter maintenance event, combined with two misconfigurations and an automation bug, descheduled network control plane jobs in several locations, causing severe network congestion across US regions.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "isolation",
+   "last_known_good",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "12a533df",
+  "company": "GitHub",
+  "year": 2023,
+  "url": "https://github.blog/news-insights/company-news/addressing-githubs-recent-availability-issues/",
+  "summary": "A new caller of an inefficient GitHub App permissions API retried on timeouts, producing very large writes that overloaded the auth token database and failed token requests.",
+  "trigger": "load",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "overload_control",
+   "validation"
+  ]
+ },
+ {
+  "id": "16c03d4b",
+  "company": "Tarsnap",
+  "year": 2016,
+  "url": "https://mail.tarsnap.com/tarsnap-announce/msg00035.html",
+  "summary": "Changed Amazon S3 failure behaviour made a background job repeatedly abort and restart, growing a log until the filesystem filled and the service shut itself down.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "headroom_alert",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "18b7f9a9",
+  "company": "Mandrill",
+  "year": 2019,
+  "url": "https://mailchimp.com/what-we-learned-from-the-recent-mandrill-outage/",
+  "summary": "A heavily loaded Postgres shard reached the transaction ID wraparound limit and shut itself down, blocking a share of email sending until large tables were truncated.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "headroom_alert",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "18f11a27",
+  "company": "Google",
+  "year": 2022,
+  "url": "https://status.cloud.google.com/incidents/eo76pxZiDgWVz4z3kmUv",
+  "summary": "A failed component on a fiber path cut backbone bandwidth, and rerouting onto a third-best path during an unfinished topology augmentation caused packet loss across regions.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "1ab67bb4",
+  "company": "Slack",
+  "year": 2021,
+  "url": "https://slack.engineering/slacks-outage-on-january-4th-2021/",
+  "summary": "An AWS Transit Gateway failed to scale with the post-holiday traffic surge, causing packet loss that saturated Slack's web tier; scaling and provisioning problems and lost dashboards slowed recovery.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "overload_control",
+   "realistic_test",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "1eb8c18a",
+  "company": "incident.io",
+  "year": 2023,
+  "url": "https://incident.io/blog/database-performance",
+  "summary": "Intermittent timeouts over two weeks came from database connection pool exhaustion, caused by many short transactions adding up, notably an unnecessary one on Slack modal submissions.",
+  "trigger": "unclear",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "1ed57793",
+  "company": "Xubuntu",
+  "year": 2025,
+  "url": "https://lists.ubuntu.com/archives/xubuntu-users/2025-November/012210.html",
+  "summary": "Attackers brute forced a vulnerable WordPress component on xubuntu.org and replaced torrent download links with a malicious zip file.",
+  "trigger": "attack",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "1f86b341",
+  "company": "Square",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20210818034431/https://medium.com/square-corner-blog/incident-summary-2017-03-16-2f65be39297",
+  "summary": "The customer authentication service overloaded its Redis through retries with a high limit and no backoff, taking down most Square products.",
+  "trigger": "unclear",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "fast_undo",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "2051f9de",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/news-insights/the-library/network-problems-last-friday/",
+  "summary": "While moving to a new aggregation network, a switch misconfiguration and a vendor MAC-learning bug saturated links, causing 18 minutes of full unavailability and degraded service all day.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "failover_tested",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "21554700",
+  "company": "Cloudflare",
+  "year": 2020,
+  "url": "https://web.archive.org/web/20211015231917/https://blog.cloudflare.com/a-byzantine-failure-in-the-real-world/",
+  "summary": "A partially failed switch made the etcd cluster read-only, triggering database primary promotions that forced replica rebuilds; an authentication database primary was overloaded without replicas, degrading the API and dashboard.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "227540d9",
+  "company": "Google",
+  "year": 2022,
+  "url": "https://status.cloud.google.com/incidents/X8SNkK2BPyCrc1sveeiu",
+  "summary": "A malfunctioning internal service flooded the Filestore API and tripped a global quota, so read-only API calls failed everywhere.",
+  "trigger": "load",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert",
+   "isolation"
+  ]
+ },
+ {
+  "id": "27332e26",
+  "company": "CircleCI",
+  "year": 2019,
+  "url": "https://discuss.circleci.com/t/postmortem-march-26-april-10-workflow-delay-incidents/30060",
+  "summary": "A series of workflow delay incidents caused by stalls in the MongoDB cluster behind the build queue, with contention from redundant index declarations, ticket exhaustion and memory eviction problems, compounded by a JVM update that shrank thread pools.",
+  "trigger": "unclear",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection"
+  ]
+ },
+ {
+  "id": "2a54fbdf",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-february-6-2025/",
+  "summary": "While handling a phishing report, an operator used an abuse tool to disable a product and took down the production R2 Gateway service, failing all R2 operations and dependent services.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "destructive_guard",
+   "fast_undo",
+   "isolation",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "2ab7ea5d",
+  "company": "CircleCI",
+  "year": 2021,
+  "url": "https://discuss.circleci.com/t/incident-report-november-8-2021-jobs-stuck-in-a-not-running-state/41890",
+  "summary": "A deploy changed a field type in the job distribution database incompatibly; rolling back left the newly written data unreadable, so jobs stayed stuck until a patch ignored the field and the backlog drained.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "last_known_good"
+  ]
+ },
+ {
+  "id": "2b730d15",
+  "company": "Discord",
+  "year": 2017,
+  "url": "https://status.discordapp.com/incidents/qk9cdgnqnhcn",
+  "summary": "An automatic GCP migration dropped a Redis primary, exposing failover bugs and a caching misconfiguration and cascading into failures that required a full service restart.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "failover_tested",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "2c6afa7e",
+  "company": "Discord",
+  "year": 2017,
+  "url": "https://status.discordapp.com/incidents/dj3l6lw926kl",
+  "summary": "CPU soft lockups on a cloud VM disconnected a presence server; mass reconnection overloaded presence and session servers ran out of memory, and the failure recurred the same day.",
+  "trigger": "third_party",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "failover_tested",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "2f800774",
+  "company": "Amazon",
+  "year": null,
+  "url": "https://aws.amazon.com/message/65649/",
+  "summary": "Power loss to storage nodes caused a surge on SimpleDB's lock service; healthy nodes timed out on handshakes and removed themselves from the cluster.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "last_known_good",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "30f41b3f",
+  "company": "Amazon",
+  "year": 2017,
+  "url": "https://aws.amazon.com/message/41926/",
+  "summary": "A mistyped input to a playbook command removed far more S3 servers than intended, forcing full restarts of the index and placement subsystems in US-EAST-1.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested",
+   "isolation"
+  ]
+ },
+ {
+  "id": "362e50ef",
+  "company": "Kickstarter",
+  "year": null,
+  "url": "https://web.archive.org/web/20170728131458/https://kickstarter.engineering/the-day-the-replication-died-e543ba45f262",
+  "summary": "Out-of-order commits plus a MySQL bug that ignored ORDER BY made replicas diverge silently, and a later row-based replication event halted all replicas.",
+  "trigger": "unclear",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection"
+  ]
+ },
+ {
+  "id": "389b2ea8",
+  "company": "OpenAI",
+  "year": 2023,
+  "url": "https://web.archive.org/web/20240426015133/https://openai.com/blog/march-20-chatgpt-outage",
+  "summary": "A server change spiked request cancellations and triggered a redis-py bug that returned other users' cached data.",
+  "trigger": "code_deploy",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "391474c5",
+  "company": "Cloudflare",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20211104160742/https://blog.cloudflare.com/how-and-why-the-leap-second-affected-cloudflare-dns/",
+  "summary": "The New Year leap second made a time difference negative in RRDNS's upstream performance tracking, causing panics and failed CNAME resolutions.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "validation"
+  ]
+ },
+ {
+  "id": "3b8ed949",
+  "company": "TravisCI",
+  "year": 2018,
+  "url": "https://www.traviscistatus.com/incidents/z2b3lz2kwcfp",
+  "summary": "A test suite run from a shell still pointed at the production database truncated all tables; applications left running then created colliding user records.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "detection"
+  ]
+ },
+ {
+  "id": "3c018450",
+  "company": "GitHub",
+  "year": 2016,
+  "url": "https://github.com/blog/2106-january-28th-incident-report",
+  "summary": "A power disruption rebooted part of the data center; one hardware class failed to see its drives, taking Redis clusters offline, and applications could not start because of a hard boot-time dependency on Redis.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "realistic_test",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "3c4d8790",
+  "company": "Amazon",
+  "year": 2013,
+  "url": "https://aws.amazon.com/message/656481/",
+  "summary": "Utility power loss followed by two generator failures took down an availability zone; a bad route from a manually restarted network device then degraded connectivity for the region.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "3dc1aad0",
+  "company": "Slack",
+  "year": 2014,
+  "url": "https://web.archive.org/web/20181208123409/https://slackhq.com/this-was-not-normal-really",
+  "summary": "An automation malfunction during routine maintenance deployed corrupted code to web and job servers; disconnected users reconnected at once and overwhelmed database capacity.",
+  "trigger": "code_deploy",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "overload_control"
+  ]
+ },
+ {
+  "id": "3df7fa04",
+  "company": "Bintray",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20210421222929/https://status.bintray.com/incidents/w4dfr0rpznkt",
+  "summary": "An impersonator got a malicious package approved into JCenter, and abuse reports about it never reached the Bintray team until a public blog post.",
+  "trigger": "attack",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "3ec01a50",
+  "company": "Heroku",
+  "year": 2022,
+  "url": "https://blog.heroku.com/april-2022-incident-review",
+  "summary": "An attacker used a compromised machine account token to access a Heroku database, stealing GitHub OAuth tokens and customer account data; containment actions cut off integrations.",
+  "trigger": "attack",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection"
+  ]
+ },
+ {
+  "id": "40a1dccf",
+  "company": "Mailgun",
+  "year": 2017,
+  "url": "https://status.mailgun.com/incidents/p9nxxql8g9rh",
+  "summary": "MongoDB configuration changes led to growing connection counts that overloaded secondaries; an erroneous rollback moved traffic to the primary and widened the outage until connection limits were applied.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "421de40e",
+  "company": "Datadog",
+  "year": 2020,
+  "url": "https://www.datadoghq.com/blog/2020-09-25-infrastructure-connectivity-issue/",
+  "summary": "Recycling a small cluster caused a surge of uncached DNS lookups, enabled by an earlier configuration change, that overwhelmed the service discovery system most components depend on. The US region was degraded.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "last_known_good",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "43611f4a",
+  "company": "Knight Capital",
+  "year": 2012,
+  "url": "https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/",
+  "summary": "A manual deployment missed one of eight order-routing servers, where a reused flag activated dead code that sent unbounded orders at market open, losing $460 million.",
+  "trigger": "code_deploy",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "fast_undo"
+  ]
+ },
+ {
+  "id": "4372c3e9",
+  "company": "Amazon",
+  "year": null,
+  "url": "https://aws.amazon.com/message/5467D2/",
+  "summary": "A brief network disruption made many DynamoDB storage servers re-request membership data that had grown large with GSIs; the metadata service timed out and retries kept it overloaded, taking down DynamoDB and dependent AWS services in US-East.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "headroom_alert",
+   "isolation",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "43866100",
+  "company": "Atlassian",
+  "year": 2022,
+  "url": "https://www.atlassian.com/engineering/post-incident-review-april-2022-outage",
+  "summary": "A maintenance script meant to delete a legacy app was given site IDs instead of app IDs and deleted 883 customer sites. Restoring them took up to 14 days.",
+  "trigger": "manual_operation",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "detection",
+   "failover_tested",
+   "realistic_test",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "44ef835a",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025/",
+  "summary": "During a credential rotation, new R2 credentials were deployed to a non-production Worker and the old ones deleted, so the production gateway could not authenticate to storage.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "4508142c",
+  "company": "Google",
+  "year": 2015,
+  "url": "https://status.cloud.google.com/incident/compute/15056#5719570367119360",
+  "summary": "Successive lightning strikes caused brief power loss to storage systems in europe-west1-b, causing persistent disk I/O errors over several days and a tiny amount of permanent data loss.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "471326a7",
+  "company": "CrowdStrike",
+  "year": 2024,
+  "url": "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/",
+  "summary": "A Rapid Response Content update supplied 21 input fields where the Windows sensor expected 20, passing a buggy validator and causing out-of-bounds reads that crashed Windows hosts, many of which needed manual remediation.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "fast_undo",
+   "last_known_good",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "490f0293",
+  "company": "Amazon",
+  "year": 2023,
+  "url": "https://aws.amazon.com/message/061323/",
+  "summary": "Lambda Frontend scaling crossed a never-before-reached per-cell capacity threshold, triggering a latent defect that left execution environments unused and raised errors across US-EAST-1 services.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "4a85c6b9",
+  "company": "Google",
+  "year": 2021,
+  "url": "https://status.cloud.google.com/incidents/6PM5mNd43NbMqjCZ5REh",
+  "summary": "A latent race condition in the load balancer configuration pipeline pushed a corrupted configuration to GCLB, causing global 404s and then a freeze on customer configuration changes.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "isolation",
+   "validation"
+  ]
+ },
+ {
+  "id": "4c0eceb1",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/news-insights/company-news/addressing-githubs-recent-availability-issues-2/",
+  "summary": "A shortened cache TTL, extra read traffic from updated client apps and peak load overwhelmed the database cluster behind authentication and user management.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "4c29293c",
+  "company": "Stack Exchange",
+  "year": 2016,
+  "url": "http://web.archive.org/web/20160720200842/https://stackstatus.net/post/147710624694/outage-postmortem-july-20-2016",
+  "summary": "A post with about 20,000 consecutive whitespace characters made a regular expression consume high CPU on the home page, failing health checks so the load balancer removed every server.",
+  "trigger": "unclear",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "validation"
+  ]
+ },
+ {
+  "id": "50371ba6",
+  "company": "WebKit code repository",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20210306015541/https://digital.ai/catalyst-blog/subversion-sha1-collision-problem-statement-prevention-and-remediation-options",
+  "summary": "Committing two different PDFs with the same SHA1 to WebKit's Subversion repository made representation sharing store only one, so checkouts failed with checksum mismatches.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "52f98a47",
+  "company": "Amazon",
+  "year": 2019,
+  "url": "https://aws.amazon.com/message/56489/",
+  "summary": "A third-party bug in a datacenter cooling control system during a host failover left it unresponsive; some cooling failed to enter its safe mode, servers overheated and shut down in one Tokyo availability zone.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "5461b705",
+  "company": "Sentry",
+  "year": 2015,
+  "url": "https://blog.sentry.io/2015/07/23/transaction-id-wraparound-in-postgres",
+  "summary": "Postgres reached its transaction ID wraparound protection and stopped accepting writes until a large table was truncated.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "54a078e0",
+  "company": "Yeller",
+  "year": null,
+  "url": "https://web.archive.org/web/20201018145502/http://yellerapp.com/posts/2014-08-04-postmortem1.html",
+  "summary": "Hosting provider network maintenance left partitions in the server cluster, delaying exception processing for hours and blocking account writes until a rolling restart.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "54a220a4",
+  "company": "Cloudflare",
+  "year": 2024,
+  "url": "https://blog.cloudflare.com/major-data-center-power-failure-again-cloudflare-code-orange-tested/",
+  "summary": "The Portland PDX01 data center lost all power when switchboards tripped; most control plane services failed over within minutes, but analytics stayed down until later that day.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "56023152",
+  "company": "Elastic",
+  "year": 2019,
+  "url": "https://www.elastic.co/blog/elastic-cloud-incident-report-feburary-4-2019",
+  "summary": "Routine patching of a ZooKeeper ensemble led to overload and loss of quorum in us-east-1, cascading into the proxy layer and Kibana.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "isolation",
+   "last_known_good",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "564002ea",
+  "company": "ARPANET",
+  "year": 1980,
+  "url": "https://datatracker.ietf.org/doc/html/rfc789.html",
+  "summary": "A malfunctioning IMP emitted routing updates with bit-corrupted sequence numbers that circulated endlessly, consuming CPU and buffers across the whole network.",
+  "trigger": "infra_failure",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "overload_control",
+   "recovery_dependency",
+   "validation"
+  ]
+ },
+ {
+  "id": "6038315e",
+  "company": "Google",
+  "year": 2019,
+  "url": "https://status.cloud.google.com/incident/storage/19002",
+  "summary": "A configuration change meant to reduce metadata storage use overloaded blob location lookups, causing a cascading failure in Google's blob storage.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "overload_control",
+   "validation"
+  ]
+ },
+ {
+  "id": "605c15d7",
+  "company": "Joyent",
+  "year": 2015,
+  "url": "https://web.archive.org/web/20220528044329/https://www.joyent.com/blog/manta-postmortem-7-27-2015",
+  "summary": "A PostgreSQL transaction-wraparound autovacuum held a lock that, combined with a waiting DROP TRIGGER, blocked all queries on one Manta metadata shard, failing about a fifth of requests.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert"
+  ]
+ },
+ {
+  "id": "626889e7",
+  "company": "CircleCI",
+  "year": 2022,
+  "url": "https://circleci.com/blog/jan-4-2023-incident-report/",
+  "summary": "Malware on an engineer's laptop stole an SSO session, letting an attacker reach production systems and exfiltrate customer secrets and encryption keys.",
+  "trigger": "attack",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection"
+  ]
+ },
+ {
+  "id": "6281089d",
+  "company": "Buildkite",
+  "year": 2016,
+  "url": "https://building.buildkite.com/outage-post-mortem-for-august-23rd-82b619a3679b",
+  "summary": "A database downgrade made without load testing could not handle US peak load; failing health checks removed servers, broken bootstrapping stopped replacements, and on-call was not woken.",
+  "trigger": "manual_operation",
+  "detected_by": "customers",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "detection",
+   "realistic_test",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "6365402c",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+  "summary": "A database permissions change made a query return duplicate rows, doubling a Bot Management feature file that exceeded a proxy limit and caused panics across the network.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "last_known_good",
+   "overload_control",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "64021422",
+  "company": "Platform.sh",
+  "year": 2016,
+  "url": "https://web.archive.org/web/20201202234639/https://medium.com/@florian_7764/technical-post-mortem-of-the-august-incident-82ab4c3d6547",
+  "summary": "During an orchestration upgrade, gateways were restarted before the orchestrator had started, emptying their application list; a ZooKeeper client library bug and an oversized node then delayed startup.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "headroom_alert"
+  ]
+ },
+ {
+  "id": "666bd4d8",
+  "company": "Google",
+  "year": 2021,
+  "url": "https://www.google.com/appsstatus/dashboard/incidents/k71P8nHp32hgcMSsC3mR",
+  "summary": "A surge in workload on the Google Meet livestream message delivery backend hit a configured threshold, raising rebuffering and latency for some viewers.",
+  "trigger": "load",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "headroom_alert"
+  ]
+ },
+ {
+  "id": "683959c3",
+  "company": "Cloudflare",
+  "year": 2022,
+  "url": "https://web.archive.org/web/20221112015610/https://blog.cloudflare.com/partial-cloudflare-outage-on-october-25-2022/",
+  "summary": "A CDN release adding tracing cleared control headers needed by Tiered Cache upper tiers, causing 530 errors for a subset of requests.",
+  "trigger": "code_deploy",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "realistic_test",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "69dcd3cb",
+  "company": "GoCardless",
+  "year": null,
+  "url": "https://gocardless.com/blog/zero-downtime-postgres-migrations-the-hard-parts/",
+  "summary": "A schema migration recreating foreign keys queued for an exclusive lock behind a long-running query on a busy table, blocking API requests for about 15 seconds.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "6c0fce5d",
+  "company": "Honeycomb",
+  "year": 2022,
+  "url": "https://www.honeycomb.io/blog/incident-review-shepherd-cache-delays/",
+  "summary": "Ingest hosts repeatedly ran out of memory and crashed amid contention on an in-memory schema cache; pre-filling the cache fixed it, though the initial trigger was never found.",
+  "trigger": "unclear",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "overload_control"
+  ]
+ },
+ {
+  "id": "6d207f53",
+  "company": "Datadog",
+  "year": 2023,
+  "url": "https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/",
+  "summary": "An automatic systemd security update restarted networkd on tens of thousands of nodes within the same window, deleting container network routes and taking down several regions.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "realistic_test",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "6d963166",
+  "company": "Amazon",
+  "year": 2025,
+  "url": "https://aws.amazon.com/message/101925/",
+  "summary": "A latent race condition in DynamoDB's DNS automation left the us-east-1 regional endpoint with an empty record, breaking DynamoDB and cascading into EC2 launches, NLB and many dependent services.",
+  "trigger": "unclear",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "destructive_guard",
+   "overload_control",
+   "realistic_test",
+   "recovery_dependency",
+   "validation"
+  ]
+ },
+ {
+  "id": "6f429c2a",
+  "company": "GoCardless",
+  "year": 2017,
+  "url": "https://gocardless.com/blog/incident-review-api-and-dashboard-outage-on-10th-october/",
+  "summary": "A disk array failure on the primary Postgres node was not followed by automatic failover because of a Pacemaker configuration interaction, taking down the API and Dashboard.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "708423dd",
+  "company": "Cloudflare",
+  "year": 2019,
+  "url": "https://web.archive.org/web/20211006055154/https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+  "summary": "A WAF rule with a heavily backtracking regular expression was pushed globally within seconds, exhausting CPU across the network and causing 502 errors.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "fast_undo",
+   "recovery_dependency",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "7496575c",
+  "company": "CircleCI",
+  "year": 2025,
+  "url": "https://discuss.circleci.com/t/post-incident-report-april-4-2025-delays-in-starting-workflows/53113",
+  "summary": "During a blue/green database upgrade, table statistics rebuilt too early were made stale by a second major version upgrade, so queries hit disk and workflows were delayed or dropped.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "validation"
+  ]
+ },
+ {
+  "id": "76a547a4",
+  "company": "Duo",
+  "year": 2018,
+  "url": "https://status.duo.com/incidents/4w07bmvnt359",
+  "summary": "Growing traffic exceeded DUO1 database capacity and requests queued waiting for connections; the backlog kept the database from recovering until the queues were flushed.",
+  "trigger": "load",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "780ec5d9",
+  "company": "Spotify",
+  "year": null,
+  "url": "https://labs.spotify.com/2013/06/04/incident-management-at-spotify/",
+  "summary": "A new Discovery feature added load on an underprovisioned Popcount service, and client retries without backoff plus heavy logging brought down access points.",
+  "trigger": "code_deploy",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert",
+   "overload_control",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "79cdc705",
+  "company": "Joyent",
+  "year": 2014,
+  "url": "https://web.archive.org/web/20220406095752/https://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014",
+  "summary": "A mistyped operator command rebooted every server in us-east-1 at once.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "7a531b47",
+  "company": "GitHub",
+  "year": 2024,
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-july-2024/",
+  "summary": "Network issues at an upstream provider made a central US backend resource unreachable, and its replication configuration did not provide resiliency, degrading Actions, Copilot and Pages.",
+  "trigger": "third_party",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "7cc89cda",
+  "company": "Stack Exchange",
+  "year": 2015,
+  "url": "http://web.archive.org/web/20150404235419/https://stackstatus.net/post/115305251014/outage-postmortem-march-31-2015",
+  "summary": "Enabling the StackEgg feature for all users added requests that, with 15s keep-alive, exceeded the load balancer session limit and caused a brief Stack Overflow outage.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "7e708ded",
+  "company": "Firefox",
+  "year": 2022,
+  "url": "https://web.archive.org/web/20250314111052/https://hacks.mozilla.org/2022/02/retrospective-and-technical-details-on-the-recent-firefox-outage/",
+  "summary": "A cloud provider made HTTP/3 the default on Mozilla's load balancers, exposing a case-sensitive header bug in Firefox that caused an infinite loop and froze all networking.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "7ee5f7df",
+  "company": "Basecamp",
+  "year": 2014,
+  "url": "https://signalvnoise.com/posts/3729-basecamp-network-attack-postmortem",
+  "summary": "A large multi-vector DDoS attack made Basecamp and related services unavailable or intermittent, followed by network quarantine by other providers.",
+  "trigger": "attack",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "84eea228",
+  "company": "Cloudflare",
+  "year": 2023,
+  "url": "https://blog.cloudflare.com/how-cloudflare-mitigated-yet-another-okta-compromise/",
+  "summary": "Attackers used a session token stolen from Okta's support system to access Cloudflare's Okta instance; it was contained without customer impact.",
+  "trigger": "attack",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "8628022d",
+  "company": "Epic Games",
+  "year": 2018,
+  "url": "https://web.archive.org/web/20220430011642/https://www.epicgames.com/fortnite/en-US/news/postmortem-of-service-outage-at-3-4m-ccu",
+  "summary": "Extreme player load caused several Fortnite service incidents; the main one was matchmaking database write queuing and thread pool starvation in the profile service.",
+  "trigger": "load",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "863324b3",
+  "company": "Microsoft",
+  "year": 2014,
+  "url": "https://azure.microsoft.com/en-us/blog/update-on-azure-storage-service-interruption/",
+  "summary": "A performance configuration change to Azure Storage, pushed to most regions at once, exposed a bug that left blob front ends in an infinite loop and disrupted dependent services.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "fast_undo",
+   "realistic_test",
+   "recovery_dependency",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "8657f597",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/response-to-salesloft-drift-incident/",
+  "summary": "An attacker used OAuth credentials stolen from the Salesloft Drift integration to exfiltrate support case text from Cloudflare's Salesforce tenant.",
+  "trigger": "attack",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "8716eb88",
+  "company": "Cloudflare",
+  "year": 2020,
+  "url": "https://web.archive.org/web/20211016040522/https://blog.cloudflare.com/cloudflare-outage-on-july-17-2020/",
+  "summary": "A router configuration change in Atlanta leaked all BGP routes into the backbone, drawing traffic to Atlanta and overwhelming it across many locations.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "validation"
+  ]
+ },
+ {
+  "id": "87ae18b0",
+  "company": "Cloudflare",
+  "year": 2023,
+  "url": "https://blog.cloudflare.com/post-mortem-on-cloudflare-control-plane-and-analytics-outage/",
+  "summary": "Power failed at a provider's data center, and Cloudflare control plane and analytics services with hidden dependencies on that facility went down; disaster recovery and a full facility bootstrap took up to two days.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "failover_tested",
+   "isolation",
+   "overload_control",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "87fc2272",
+  "company": "Google",
+  "year": 2025,
+  "url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+  "summary": "A quota policy change with blank fields replicated globally and hit an unguarded null pointer in Service Control, crash-looping it in every region and causing API 503 errors.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "last_known_good",
+   "overload_control",
+   "realistic_test",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "880ab9ae",
+  "company": "Bungie",
+  "year": 2020,
+  "url": "https://web.archive.org/web/20230504222953/https://www.bungie.net/en/News/Article/48723",
+  "summary": "After a hotfix launch some game servers crashed, and their manual restarts skipped the configuration override and version check, so they ran old code that destroyed players' currency and materials.",
+  "trigger": "code_deploy",
+  "detected_by": "customers",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "validation"
+  ]
+ },
+ {
+  "id": "88cce619",
+  "company": "TravisCI",
+  "year": 2015,
+  "url": "https://www.traviscistatus.com/incidents/khzk8bg4p9sy",
+  "summary": "A rotated vSphere password was not updated in the cleanup service, so thousands of build VMs leaked and exhausted the OS X cluster. Draining the backlog then exposed a CPU reservation limit that caused boot failures.",
+  "trigger": "config_change",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "headroom_alert",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "8c6d57ba",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage/",
+  "summary": "A dashboard release with a React hook bug caused repeated Tenant Service API calls that, coinciding with a service deployment, overwhelmed it and broke API authorization and the dashboard.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "headroom_alert",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "8ce68b2c",
+  "company": "Amazon",
+  "year": 2012,
+  "url": "https://aws.amazon.com/message/680342/",
+  "summary": "A replaced data collection server and incomplete DNS propagation triggered a memory leak in EBS storage server agents, leaving volumes stuck and impacting EC2 APIs, RDS and ELB.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "detection",
+   "failover_tested",
+   "headroom_alert",
+   "isolation"
+  ]
+ },
+ {
+  "id": "8f99df46",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/2022-03-23-an-update-on-recent-service-disruptions/",
+  "summary": "Peak load and poor query performance pushed the database proxy for the shared mysql1 cluster to its connection limit, failing all writes.",
+  "trigger": "load",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "903eeb59",
+  "company": "Azure",
+  "year": 2012,
+  "url": "https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/",
+  "summary": "A leap-day date bug made guest agents create invalid certificates, cascading servers into a faulty state; a rushed fix with an incompatible networking plugin then disconnected every VM in seven clusters.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "isolation",
+   "realistic_test",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "91002963",
+  "company": "incident.io",
+  "year": 2021,
+  "url": "https://incident.io/blog/one-two-skip-a-few",
+  "summary": "Promoting a Postgres follower during a database upgrade advanced per-organization sequences by 32, so customers' incident identifiers suddenly skipped numbers.",
+  "trigger": "manual_operation",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "9162f112",
+  "company": "Google",
+  "year": 2021,
+  "url": "https://status.cloud.google.com/incidents/1xkAB1KmLrh5g3v9ZEZ7",
+  "summary": "A new infrastructure feature triggered a latent bug in internal load balancer code, causing front-end load balancing failures for services in Europe.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "9251eb58",
+  "company": "Cloudflare",
+  "year": 2023,
+  "url": "https://blog.cloudflare.com/1-1-1-1-lookup-failures-on-october-4th-2023/",
+  "summary": "A new ZONEMD record in the DNS root zone could not be parsed, so 1.1.1.1 resolvers kept serving a stale copy until its DNSSEC signatures expired and they began returning SERVFAIL.",
+  "trigger": "third_party",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "93152e98",
+  "company": "Zerodha",
+  "year": 2018,
+  "url": "https://zerodha.com/marketintel/bulletin/105569/postmortem-trading-and-hanging-orders-on-12th-april-2018",
+  "summary": "A primary exchange leased line failed and its backup flapped, leaving orders pending and some positions hanging.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "9555def9",
+  "company": "AppNexus",
+  "year": 2013,
+  "url": "https://web.archive.org/web/20250505112812/https://medium.com/xandr-tech/2013-09-17-outage-postmortem-586b19ae4307",
+  "summary": "A data update triggered a latent double-free bug that crashed every impression bus server worldwide after passing validation, halting and then degrading ad serving.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "realistic_test",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "9711760b",
+  "company": "CircleCI",
+  "year": 2015,
+  "url": "https://circleci.statuspage.io/incidents/hr0mm9xmm3x6",
+  "summary": "A surge of delayed GitHub push hooks overwhelmed the main database that also backed the build queue, halting builds until the queues were purged and the database moved to new hardware.",
+  "trigger": "load",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "overload_control"
+  ]
+ },
+ {
+  "id": "97c67a0f",
+  "company": "Google",
+  "year": 2022,
+  "url": "https://status.cloud.google.com/incidents/mREMLwZFe3FuLLn3zfTw",
+  "summary": "A traffic increase combined with an RPC library bug deadlocked and overloaded BigQuery Storage Write API frontends until stuck instances were restarted.",
+  "trigger": "load",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "overload_control"
+  ]
+ },
+ {
+  "id": "98a347cd",
+  "company": "Honeycomb",
+  "year": null,
+  "url": "https://www.honeycomb.io/blog/incident-resolution-september-retrospective/",
+  "summary": "While scaling up retrievers with an untried runbook, a mistyped topic name was written to the SLO consumer database, crash-looping the consumer and delaying SLO processing.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "realistic_test",
+   "validation"
+  ]
+ },
+ {
+  "id": "9ca1ccb1",
+  "company": "Amazon",
+  "year": 2018,
+  "url": "https://aws.amazon.com/message/74876-2/",
+  "summary": "A configuration update removed the minimum healthy host setting for the Seoul DNS resolver fleet, shrinking it until instance DNS queries failed.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "validation"
+  ]
+ },
+ {
+  "id": "9d57edd2",
+  "company": "Instapaper",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20211124170124/https://medium.com/making-instapaper/instapaper-outage-cause-recovery-3c32a7e9cc5f",
+  "summary": "Instapaper's RDS MySQL bookmarks table hit an unknown 2TB ext3 file size limit inherited from an old instance, so inserts failed; backups had the same limit and the database had to be rebuilt.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested",
+   "headroom_alert"
+  ]
+ },
+ {
+  "id": "9d684692",
+  "company": "CircleCI",
+  "year": 2021,
+  "url": "https://discuss.circleci.com/t/postmortem-may-21-2021-delay-in-starting-docker-jobs-machine-remote-docker-environments-blocked/40274",
+  "summary": "A RabbitMQ upgrade introduced an acknowledgment timeout that silently dropped consumers of a VM cleanup queue, leading to exhausted cloud quotas and delayed or blocked jobs.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "9f35d7ce",
+  "company": "Google",
+  "year": 2016,
+  "url": "https://status.cloud.google.com/incident/compute/16007",
+  "summary": "Removal of an unused IP block triggered bugs in network management software, which pushed a configuration withdrawing all Compute Engine IP blocks despite a failing canary. External connectivity was lost in all regions.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "last_known_good",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "a23420b1",
+  "company": "Fastly",
+  "year": null,
+  "url": "https://www.fastly.com/blog/summary-of-june-8-outage",
+  "summary": "A valid customer configuration change triggered a latent bug from an earlier software deployment, making most of the network return errors.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation"
+  ]
+ },
+ {
+  "id": "a25aa4cf",
+  "company": "GitHub",
+  "year": 2018,
+  "url": "https://blog.github.com/2018-10-30-oct21-post-incident-analysis/",
+  "summary": "Maintenance on optical equipment cut connectivity for 43 seconds, causing automated MySQL failover to the West Coast; divergent writes and slow restores led to a day of degraded service.",
+  "trigger": "manual_operation",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "a5487057",
+  "company": "Amazon",
+  "year": 2021,
+  "url": "https://aws.amazon.com/message/12721/",
+  "summary": "An automated capacity scaling activity caused internal clients to surge connections, congesting the devices between AWS's internal and main networks; retries sustained the congestion and impaired many services in US-EAST-1.",
+  "trigger": "load",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "detection",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "a54f58e0",
+  "company": "CircleCI",
+  "year": 2025,
+  "url": "https://discuss.circleci.com/t/post-incident-report-april-4-2025-circleci-ui-loading-build-triggering-issues/53208",
+  "summary": "An operator manually changed WAF configuration, believing the action was read-only, and the rule blocked legitimate traffic to the UI and build triggering.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "a7589d7e",
+  "company": "TravisCI",
+  "year": 2016,
+  "url": "https://web.archive.org/web/20221220114914/https://blog.travis-ci.com/2016-09-30-the-day-we-deleted-our-vm-images/",
+  "summary": "A re-enabled image cleanup service that only fetched the 100 newest catalog entries deleted all stable GCE VM images, stopping builds; rolling forward to untested images broke many users' builds.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "a9be7ff6",
+  "company": "Cloudflare",
+  "year": null,
+  "url": "https://web.archive.org/web/20211006135542/https://blog.cloudflare.com/todays-outage-post-mortem-82515/",
+  "summary": "A router rule built from bogus attack-profiler output was pushed network-wide with Flowspec and made every edge router exhaust its RAM and crash.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "overload_control",
+   "recovery_dependency",
+   "staged_rollout",
+   "validation"
+  ]
+ },
+ {
+  "id": "a9f4194e",
+  "company": "Google",
+  "year": null,
+  "url": "https://gist.github.com/jomo/2bae3821acb433d0446d",
+  "summary": "A bug from a mail system refactoring left notifications unmarked while sending, so a cron job resent the same email dozens of times.",
+  "trigger": "code_deploy",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "ab8836c5",
+  "company": "Launchdarkly",
+  "year": 2025,
+  "url": "https://launchdarkly.com/blog/what-happened-what-we-learned-and-how-were-improving/",
+  "summary": "An AWS us-east-1 outage degraded LaunchDarkly; during recovery, reverting to a legacy routing path with cold caches caused an SDK retry storm that took down streaming flag delivery for many more hours.",
+  "trigger": "third_party",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "isolation",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "ad5f41e2",
+  "company": "Twilio",
+  "year": 2013,
+  "url": "https://www.twilio.com/blog/2013/07/billing-incident-post-mortem-breakdown-analysis-and-root-cause.html",
+  "summary": "A network loss made all Redis replicas resync at once, overloading the master; restarting it with a bad config wiped account balances, causing repeated card charges and account suspensions.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested",
+   "overload_control",
+   "validation"
+  ]
+ },
+ {
+  "id": "add3c5ef",
+  "company": "Amazon",
+  "year": 2008,
+  "url": "https://web.archive.org/web/20220403060108/https://status.aws.amazon.com/s3-20080720.html",
+  "summary": "Single-bit corruption in S3 internal state messages spread through the gossip protocol, so servers could not process requests until the whole system state was cleared and restarted.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "ae0ebd1a",
+  "company": "Metrist",
+  "year": 2022,
+  "url": "https://web.archive.org/web/20230927050430/https://metrist.io/blog/how-we-found-azures-unannounced-breaking-change/",
+  "summary": "Azure made a previously optional CosmosDB field mandatory without notice, so container creation calls in Metrist's service monitor began failing in two regions.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "b1d07b87",
+  "company": "GitHub",
+  "year": 2021,
+  "url": "https://github.blog/2021-12-01-github-availability-report-november-2021/",
+  "summary": "The final rename of a large MySQL schema migration deadlocked many read replicas, and the remaining replicas could not carry the load, degrading core services.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "isolation",
+   "overload_control",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "b1e6f2e4",
+  "company": "GitHub",
+  "year": 2020,
+  "url": "https://github.blog/news-insights/company-news/february-service-disruptions-post-incident-analysis/",
+  "summary": "Database connections to ProxySQL crossed a threshold while its file descriptor limit had been silently capped far below the intended value, stalling writes on the mysql1 cluster.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "realistic_test",
+   "validation"
+  ]
+ },
+ {
+  "id": "b1f5ff90",
+  "company": "Sentry",
+  "year": 2016,
+  "url": "https://blog.sentry.io/2016/06/14/security-incident-june-12-2016",
+  "summary": "Conflicting S3 access policies left a bucket with partial database backups accessible to any AWS account; credentials and passwords were invalidated, though no access was found.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "validation"
+  ]
+ },
+ {
+  "id": "b207a812",
+  "company": "GitHub",
+  "year": 2024,
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2024/",
+  "summary": "After a database migration, one site's DNS infrastructure stopped resolving lookups, and recovery attempts cascaded, degrading Copilot, Actions and code search.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": []
+ },
+ {
+  "id": "b282680d",
+  "company": "ESLint",
+  "year": 2018,
+  "url": "https://eslint.org/blog/2018/07/postmortem-for-malicious-package-publishes",
+  "summary": "An attacker used a maintainer's reused password to access their npm account, which lacked two-factor authentication, and published malicious ESLint packages that stole npm tokens.",
+  "trigger": "attack",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "b796c429",
+  "company": "Amazon",
+  "year": 2021,
+  "url": "https://aws.amazon.com/message/17908/",
+  "summary": "A latent defect in a network device operating system, triggered by particular customer packets, caused devices in one Direct Connect layer to fail, producing packet loss for Tokyo Region customers until a new failover protocol was disabled.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "b856ff23",
+  "company": "TravisCI",
+  "year": 2017,
+  "url": "https://www.traviscistatus.com/incidents/sxrh0l46czqn",
+  "summary": "A new build worker version mishandled job exit status, and rollback silently failed because the old image was not tagged in the new registry.",
+  "trigger": "code_deploy",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "fast_undo",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "bc89fe04",
+  "company": "Heroku",
+  "year": 2020,
+  "url": "https://blog.heroku.com/how-i-broke-git-push-heroku-main",
+  "summary": "Code was deployed to production instances that had not received a new config variable, so calls to a private API returned 401s.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "validation"
+  ]
+ },
+ {
+  "id": "bcdcd28d",
+  "company": "Razorpay",
+  "year": 2019,
+  "url": "https://web.archive.org/web/20250207075402/https://razorpay.com/blog/day-of-rds-multi-az-failover/",
+  "summary": "An RDS Multi-AZ failover, with a non-durable InnoDB flush setting, lost a few seconds of committed data, caused 5xx errors and broke replication on all replicas.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "be08b65d",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/",
+  "summary": "The storage infrastructure behind Workers KV, partly run by a third-party cloud provider, failed, taking down KV and the many Cloudflare products that depend on it.",
+  "trigger": "third_party",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "c18aa35f",
+  "company": "PagerDuty",
+  "year": 2013,
+  "url": "https://web.archive.org/web/20211019062735/https://www.pagerduty.com/blog/outage-post-mortem-april-13-2013/",
+  "summary": "A peering point shared by two AWS regions degraded, taking two of PagerDuty's three datacenters offline and halting notification dispatch.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "isolation"
+  ]
+ },
+ {
+  "id": "c1a736c0",
+  "company": "Okta",
+  "year": 2022,
+  "url": "https://www.okta.com/blog/2022/03/oktas-investigation-of-the-january-2022-compromise/",
+  "summary": "An attacker with remote access to a third-party support engineer's computer could control a session logged into Okta support tools and take screenshots, potentially exposing up to 366 customer tenants.",
+  "trigger": "attack",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "c2bf0b6e",
+  "company": "Facebook",
+  "year": null,
+  "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+  "summary": "A maintenance command meant to assess backbone capacity disconnected all data centers, which also caused DNS servers to withdraw their BGP routes; lost access and tools slowed recovery.",
+  "trigger": "manual_operation",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "c3cc1d3d",
+  "company": "CircleCI",
+  "year": 2015,
+  "url": "https://status.circleci.com/incidents/8rklh3qqckp1",
+  "summary": "At peak load, queued database operations stopped the Linux build queue from draining; recovery was slowed by lacking load-shedding tools, leftover bad state and misfiring throttles.",
+  "trigger": "load",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "overload_control"
+  ]
+ },
+ {
+  "id": "c535fd83",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/news-insights/the-library/denial-of-service-attacks/",
+  "summary": "A DDoS attack sending crafted HTTP requests, then SSL connection floods, exhausted load balancer and application capacity, making GitHub largely unreachable for about two hours.",
+  "trigger": "attack",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "cb229706",
+  "company": "Gitlab",
+  "year": 2017,
+  "url": "https://about.gitlab.com/2017/02/10/postmortem-of-database-outage-of-january-31/",
+  "summary": "While repairing lagging replication, an engineer wiped the primary database directory by mistake; backups had been failing silently, so restore from a staging snapshot took about 18 hours.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "cc37f1e3",
+  "company": "Google",
+  "year": 2017,
+  "url": "https://status.cloud.google.com/incident/compute/17007#5659118702428160",
+  "summary": "A load balancer config master lost access to the distributed file system, and after mastership moved to it a badly out-of-date configuration was pushed, causing garbage collection, restarts and 502 errors.",
+  "trigger": "infra_failure",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "validation"
+  ]
+ },
+ {
+  "id": "cc924570",
+  "company": "Honeycomb",
+  "year": 2023,
+  "url": "https://www.honeycomb.io/blog/incident-review-what-comes-up-must-first-go-down/",
+  "summary": "Flipping a cluster-migration flag permanently stopped cache timestamp writes; the cold schema cache overloaded the main MySQL database, which deadlocked and took down the whole service.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "fast_undo",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "cec4150b",
+  "company": "Google",
+  "year": 2012,
+  "url": "https://web.archive.org/web/20151008061104/http://code.google.com/p/chromium/issues/detail?id=165171",
+  "summary": "A faulty load balancing config change broke a shared quota service, so Chrome Sync servers told clients to throttle all data types, including ones unknown to them, which crashed Chrome.",
+  "trigger": "config_change",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "last_known_good",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "cfb0cfbf",
+  "company": "Cloudflare",
+  "year": 2023,
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-october-30-2023/",
+  "summary": "A bug in a deployment tool pointed Workers KV production at a staging build, so KV returned 401s and dependent Cloudflare products failed.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "isolation",
+   "recovery_dependency",
+   "validation"
+  ]
+ },
+ {
+  "id": "d0699f4f",
+  "company": "Mozilla",
+  "year": 2019,
+  "url": "https://web.archive.org/web/20250303152906/https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/",
+  "summary": "A certificate in the add-on signing chain expired, causing a Firefox add-ons outage that needed multiple emergency fixes.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "d159aad4",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/news-insights/the-library/downtime-last-saturday/",
+  "summary": "Terminating a switch agent during network maintenance caused a disruptive MLAG failover that blocked traffic for about 90 seconds; fileserver pairs then tried to shut each other down and many ended with both nodes off, requiring hours of manual recovery.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "failover_tested",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "d239d99e",
+  "company": "Basecamp",
+  "year": 2018,
+  "url": "https://web.archive.org/web/20220529044310/https://m.signalvnoise.com/postmortem-on-the-read-only-outage-of-basecamp-on-november-9th-2018/",
+  "summary": "The events table reached the maximum 32-bit integer ID, leaving Basecamp 3 read-only for almost five hours.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "headroom_alert"
+  ]
+ },
+ {
+  "id": "d4066868",
+  "company": "Amazon",
+  "year": 2011,
+  "url": "https://aws.amazon.com/message/65648/",
+  "summary": "A network capacity change in one US East Availability Zone shifted EBS traffic onto a low-capacity backup network. Restoring connectivity set off a re-mirroring storm that exhausted cluster capacity, stuck volumes and degraded EBS APIs region-wide and RDS.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "detection",
+   "failover_tested",
+   "headroom_alert",
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "d4bad48c",
+  "company": "Cloudflare",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20211029020126/https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/",
+  "summary": "Migrating features to a new HTML parser changed buffering and exposed an old buffer overrun in the legacy parser, leaking other requests' memory, including secrets, into responses and search caches.",
+  "trigger": "code_deploy",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "fast_undo",
+   "isolation",
+   "validation"
+  ]
+ },
+ {
+  "id": "d7283f9f",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/",
+  "summary": "A surge of requests from one customer saturated Cloudflare's links with AWS us-east-1, and AWS's prefix withdrawals pushed traffic onto links that also saturated.",
+  "trigger": "load",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "d8472ca9",
+  "company": "incident.io",
+  "year": 2025,
+  "url": "https://incident.io/blog/service-disruption-october-20th-2025",
+  "summary": "An AWS us-east-1 outage hit third-party providers, delaying on-call notifications and breaking authentication and note taking; a Docker Hub dependency blocked deploying fixes.",
+  "trigger": "third_party",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "fast_undo",
+   "isolation",
+   "overload_control",
+   "recovery_dependency"
+  ]
+ },
+ {
+  "id": "d9d30283",
+  "company": "Cloudflare",
+  "year": 2025,
+  "url": "https://blog.cloudflare.com/5-december-2025-outage/",
+  "summary": "A globally propagated killswitch disabling a WAF test rule hit a latent Lua nil error in the FL1 proxy, returning HTTP 500s for a portion of traffic.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "last_known_good",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "dc5c560a",
+  "company": "CircleCI",
+  "year": 2013,
+  "url": "https://web.archive.org/web/20180121023549/http://circleci.com/blog/mongohq-security-incident-response/",
+  "summary": "Attackers who compromised CircleCI's database provider accessed its database, so CircleCI shut down its site and builds and revoked keys and tokens.",
+  "trigger": "attack",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "ddc53062",
+  "company": "Cloudflare",
+  "year": 2026,
+  "url": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026/",
+  "summary": "A newly deployed cleanup sub-task queried the Addressing API with an empty flag, got all BYOIP prefixes back and began deleting them, withdrawing about 1,100 customer prefixes from BGP.",
+  "trigger": "code_deploy",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "fast_undo",
+   "realistic_test",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "df9c6463",
+  "company": "Google",
+  "year": 2024,
+  "url": "https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident",
+  "summary": "A parameter left blank in an internal provisioning tool gave a customer's VMware Engine Private Cloud a one-year term, after which it was automatically deleted.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "destructive_guard",
+   "validation"
+  ]
+ },
+ {
+  "id": "e2a84f72",
+  "company": "Google",
+  "year": 2022,
+  "url": "https://status.cloud.google.com/incidents/vLsxuKoRvykNHW3nnhsJ",
+  "summary": "A new network control plane configuration rollout reduced backbone capacity for lower-priority traffic, and rolling it back was slowed by that reduced capacity.",
+  "trigger": "config_change",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "fast_undo",
+   "isolation",
+   "recovery_dependency",
+   "validation"
+  ]
+ },
+ {
+  "id": "e5734c70",
+  "company": "Chef.io",
+  "year": 2014,
+  "url": "https://www.chef.io/blog/2014/07/10/supermarket-intermittent-unresponsiveness-postmortem/",
+  "summary": "Soon after launch the undersized Supermarket community site became slow and unresponsive under load, with short health check timeouts removing nodes and cascading traffic onto the rest.",
+  "trigger": "load",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "overload_control",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "e740c521",
+  "company": "Cloudflare",
+  "year": 2024,
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-june-20-2024/",
+  "summary": "A newly activated DDoS rule triggered a latent rate-limiter bug that put request-handling processes into infinite loops; traffic rebalancing spread the poisoning across data centres.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection",
+   "isolation",
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "e9c68344",
+  "company": "GitHub",
+  "year": 2026,
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-february-2026/",
+  "summary": "A configuration change to a user settings cache caused mass simultaneous cache rewrites that overwhelmed shared background infrastructure and exhausted Git proxy connections, twice in one day.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "fast_undo",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "eaf7c17e",
+  "company": "Shapeshift",
+  "year": 2016,
+  "url": "http://web.archive.org/web/20160610080136/https://www.scribd.com/doc/309574927/ShapeShift-Post-Mortem-Public",
+  "summary": "ShapeShift suffered three breaches: an insider theft, then two intrusions by an outside attacker who had bought access information from a former employee, installed a rootkit and took coins.",
+  "trigger": "attack",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "eb432b22",
+  "company": "Telstra",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20170202055452/https://www.businessinsider.com.au/a-fire-in-a-telstra-exchange-is-causing-flight-delays-and-network-outages-2017-2",
+  "summary": "A fire at a Telstra exchange damaged power infrastructure, disrupting mobile and fixed services.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "edd1f24a",
+  "company": "Parity",
+  "year": 2017,
+  "url": "https://web.archive.org/web/20180830181639/https://paritytech.io/the-multi-sig-hack-a-postmortem/",
+  "summary": "Attackers exploited unguarded initialisation functions in Parity's multi-signature wallet contract to take ownership of wallets and steal funds.",
+  "trigger": "attack",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "ef60cb3e",
+  "company": "Netflix",
+  "year": 2012,
+  "url": "https://netflixtechblog.com/post-mortem-of-october-22-2012-aws-degradation-efcee3ab40d5",
+  "summary": "An AWS availability zone degradation caused intermittent problems for some Netflix customers until Netflix evacuated the zone.",
+  "trigger": "third_party",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection"
+  ]
+ },
+ {
+  "id": "f09dc0d0",
+  "company": "Honeycomb",
+  "year": null,
+  "url": "https://www.honeycomb.io/blog/incident-review-designed-failing/",
+  "summary": "A customer SLO whose indicator never returned valid results caused a backfill to relaunch every minute, exhausting shared Lambda capacity and degrading queries and alerting.",
+  "trigger": "load",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "overload_control"
+  ]
+ },
+ {
+  "id": "f143d133",
+  "company": "Amazon",
+  "year": null,
+  "url": "https://aws.amazon.com/message/4372T8/",
+  "summary": "A utility power sag in Sydney drained DRUPS units before breakers opened, cutting power to many instances in one Availability Zone; a software bug slowed recovery.",
+  "trigger": "infra_failure",
+  "detected_by": "unstated",
+  "recovery_worsened": true,
+  "recovery_kind": "surge",
+  "safeguards": [
+   "failover_tested"
+  ]
+ },
+ {
+  "id": "f3c05d91",
+  "company": "Etsy",
+  "year": 2012,
+  "url": "https://web.archive.org/web/20211201033341/https://codeascraft.com/2012/01/23/solr-bittorrent-index-replication/",
+  "summary": "While testing multicast rsync for search index replication in production, the multicast traffic saturated core switch CPUs and made the whole site unreachable for several minutes.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "f47ce59f",
+  "company": "Cloudflare",
+  "year": 2023,
+  "url": "https://blog.cloudflare.com/cloudflare-incident-on-january-24th-2023/",
+  "summary": "A release that added a last-seen field to service tokens overwrote client secrets with empty strings, breaking authentication for internal accounts and the products they power.",
+  "trigger": "code_deploy",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "fast_undo",
+   "validation"
+  ]
+ },
+ {
+  "id": "f49abf74",
+  "company": "GitHub",
+  "year": 2021,
+  "url": "https://github.blog/news-insights/company-news/github-availability-report-may-2021/",
+  "summary": "A foreign key for scoped tokens exceeded the INT32 maximum, causing high failure rates for Actions, Pages, API and git operations until migrated to INT64.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "headroom_alert"
+  ]
+ },
+ {
+  "id": "f75555e5",
+  "company": "Google",
+  "year": 2014,
+  "url": "https://googleblog.blogspot.com/2014/01/todays-outage-for-several-google.html",
+  "summary": "A bug in a configuration generator produced a bad configuration that was sent to live services, causing errors for logged-in Google products.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "f780e1d1",
+  "company": "GitHub",
+  "year": null,
+  "url": "https://github.blog/news-insights/the-library/dns-outage-post-mortem/",
+  "summary": "A firewall and DNS config rollout left the caching name server unrestarted due to a Puppet bug; a DNS deployment run during investigation then built a corrupted zone file, and fileservers exhausted memory.",
+  "trigger": "config_change",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "destructive_guard",
+   "overload_control",
+   "recovery_dependency",
+   "validation"
+  ]
+ },
+ {
+  "id": "f85f00ba",
+  "company": "BBC Online",
+  "year": 2014,
+  "url": "https://www.bbc.co.uk/blogs/internet/entries/a37b0470-47d4-3991-82bb-a7d5b8803771",
+  "summary": "A surge in load on the metadata database, coinciding with a caching layer pool failure, broke iPlayer and the BBC homepage over a weekend; root causes were still being investigated.",
+  "trigger": "unclear",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "f8672f16",
+  "company": "incident.io",
+  "year": 2022,
+  "url": "https://incident.io/blog/intermittent-downtime",
+  "summary": "Processing a bad Pub/Sub message panicked in an unrecovered goroutine, repeatedly crashing the monolith until the affected subscriptions were purged.",
+  "trigger": "unclear",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "isolation",
+   "last_known_good"
+  ]
+ },
+ {
+  "id": "fb17410f",
+  "company": "Cloudflare",
+  "year": 2026,
+  "url": "https://blog.cloudflare.com/route-leak-incident-january-22-2026/",
+  "summary": "An automated routing policy change removing prefix lists left export policies too permissive, leaking IPv6 BGP routes from Miami and causing congestion and loss.",
+  "trigger": "config_change",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "detection",
+   "validation"
+  ]
+ },
+ {
+  "id": "fd1e7a9e",
+  "company": "Homebrew",
+  "year": 2018,
+  "url": "https://web.archive.org/web/20210813020247/https://brew.sh/2018/08/05/security-incident-disclosure/",
+  "summary": "A GitHub access token with elevated scopes leaked from Homebrew's Jenkins, giving a security researcher push access to core repositories; no packages were compromised.",
+  "trigger": "attack",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "ff0d2c49",
+  "company": "Linux",
+  "year": 2008,
+  "url": "https://web.archive.org/web/20220427012208/https://lkml.org/lkml/2009/1/2/373",
+  "summary": "The leap second handler in the Linux kernel logged a message while holding a time lock, which under load could deadlock and hang the machine.",
+  "trigger": "limit_or_expiry",
+  "detected_by": "customers",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": []
+ },
+ {
+  "id": "ff5ccc2a",
+  "company": "Stack Overflow",
+  "year": 2014,
+  "url": "https://web.archive.org/web/20201020103424/https://stackstatus.net/post/96025967369/outage-post-mortem-august-25th-2014",
+  "summary": "An iptables change on the HAProxy load balancers, prompted by a misleading comment, blocked return traffic from web servers and took all Stack Exchange sites down briefly.",
+  "trigger": "config_change",
+  "detected_by": "automated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "staged_rollout"
+  ]
+ },
+ {
+  "id": "ffaab405",
+  "company": "Amazon",
+  "year": 2024,
+  "url": "https://aws.amazon.com/message/073024/",
+  "summary": "A routine deployment in a Kinesis cell with many low-throughput shards led the new cell management system to overload a few hosts, misjudge healthy hosts as unhealthy and degrade Kinesis and dependent services.",
+  "trigger": "code_deploy",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "overload_control",
+   "realistic_test"
+  ]
+ },
+ {
+  "id": "ffbb379c",
+  "company": "CircleCI",
+  "year": 2023,
+  "url": "https://status.circleci.com/incidents/dcqb3fykhgvg",
+  "summary": "A Kubernetes upgrade left kube-proxy unable to sync iptables, corrupting networking across the production cluster and stopping jobs from starting.",
+  "trigger": "manual_operation",
+  "detected_by": "staff",
+  "recovery_worsened": true,
+  "recovery_kind": "action",
+  "safeguards": [
+   "detection"
+  ]
+ },
+ {
+  "id": "fff96a4c",
+  "company": "incident.io",
+  "year": 2023,
+  "url": "https://incident.io/blog/clouds-caches-and-connection-conundrums",
+  "summary": "After a move to Google Cloud, bursts of new outbound connections saturated a node networking agent, causing database and cache timeouts. A runaway query making thousands of external calls made it worse.",
+  "trigger": "unclear",
+  "detected_by": "unstated",
+  "recovery_worsened": false,
+  "recovery_kind": null,
+  "safeguards": [
+   "overload_control"
+  ]
+ }
+]
